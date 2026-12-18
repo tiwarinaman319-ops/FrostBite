@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+node_modules/
+frontend/node_modules/
+__pycache__/
+**/__pycache__/
+*.pyc
+**/*.pyc
+*.pyo
+data/
+.git/
+.gitignore
+**/*service-account*.json
+firebase-service-account.json

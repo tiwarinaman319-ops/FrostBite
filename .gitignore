@@ -1,0 +1,15 @@
+node_modules/
+frontend/node_modules/
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+data/
+database/*.db-wal
+database/*.db-shm
+.env
+.env.*
+!.env.example
+**/*service-account*.json
+firebase-service-account.json
+.vercel

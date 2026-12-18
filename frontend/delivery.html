@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#fffaf5">
+    <title>Delivery Partner OTP Verification | FrostBite Creamery</title>
+    <link rel="icon" type="image/png" href="assets/frostbite-favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="delivery-page">
+    <div class="announcement-bar" role="region" aria-label="Cold-chain delivery partner notice">
+        <p>⚡ FrostBite Express Rider Portal · 15–20 min cold-chain delivery · −18°C dry-ice packed</p>
+    </div>
+
+    <header class="site-header">
+        <div class="navbar delivery-navbar">
+            <div class="brand-group">
+                <a class="brand" href="/" aria-label="FrostBite home">
+                    <img class="brand-logo" src="assets/frostbite-logo.webp" alt="" width="40" height="40">
+                    <span>Frost<span>Bite</span></span>
+                </a>
+            </div>
+            <div class="delivery-navbar-meta">
+                <span class="tracking-badge">🛵 Rider Handover</span>
+                <a class="orders-back-link" href="/">Back to Store</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="delivery-verify-main">
+        <section class="delivery-verify-card" aria-labelledby="delivery-title">
+            <div class="delivery-verify-hero">
+                <img class="mascot-art delivery-verify-mascot" id="delivery-mascot"
+                    src="assets/mascot/frosty-delivery.webp"
+                    alt="Frosty delivering a cold-chain FrostBite ice cream box"
+                    width="112" height="112" decoding="async">
+                <div class="delivery-verify-copy">
+                    <p class="eyebrow">FrostBite Cold-Chain Dispatch</p>
+                    <h1 id="delivery-title">Delivery Partner OTP Verification</h1>
+                    <p class="delivery-verify-subtitle">Enter the order number, customer mobile number, and 4-digit customer OTP to confirm doorstep delivery.</p>
+                </div>
+            </div>
+
+            <div class="delivery-verify-status" id="delivery-verify-status" role="status" aria-live="polite" hidden></div>
+
+            <form class="delivery-verify-form" id="delivery-verify-form" novalidate>
+                <div class="delivery-field">
+                    <label class="payment-field-label" for="delivery-order-number">Order Number</label>
+                    <input id="delivery-order-number" name="orderNumber" type="text"
+                        placeholder="FB-XXXXXXXX" autocomplete="off" autocapitalize="characters"
+                        spellcheck="false" aria-describedby="error-delivery-order" required>
+                    <p class="field-error" id="error-delivery-order" hidden></p>
+                </div>
+
+                <div class="delivery-field">
+                    <label class="payment-field-label" for="delivery-phone">Customer Mobile Number</label>
+                    <input id="delivery-phone" name="phone" type="tel" inputmode="numeric" maxlength="14"
+                        placeholder="9876543210" autocomplete="tel"
+                        aria-describedby="error-delivery-phone" required>
+                    <p class="field-error" id="error-delivery-phone" hidden></p>
+                </div>
+
+                <div class="delivery-field delivery-otp-field">
+                    <label class="payment-field-label" for="delivery-otp">Customer 4-Digit OTP</label>
+                    <input id="delivery-otp" class="delivery-otp-input" name="otp" type="text"
+                        inputmode="numeric" pattern="\d{4}" maxlength="4"
+                        placeholder="4-digit OTP" autocomplete="one-time-code"
+                        aria-describedby="error-delivery-otp" required>
+                    <p class="field-error" id="error-delivery-otp" hidden></p>
+                </div>
+
+                <button class="checkout-button delivery-submit-button" id="delivery-verify-submit" type="submit">
+                    Verify OTP &amp; Complete Delivery
+                </button>
+            </form>
+
+            <section class="delivery-verified-summary" id="delivery-verified-summary" hidden
+                aria-live="polite" aria-label="Verified order summary"></section>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a class="brand" href="/">
+                    <img class="brand-logo" src="assets/frostbite-logo.webp" alt="" width="40" height="40">
+                    <span>Frost<span>Bite</span></span>
+                </a>
+                <p>Small-batch scoops, sundae cones, pints, and non-dairy sorbets packed at −18°C for melt-free doorstep delivery across Mumbai.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Explore</h3>
+                <ul>
+                    <li><a href="/#flavours">All flavours</a></li>
+                    <li><a href="/orders.html">My Orders</a></li>
+                    <li><a href="/#about">Our creamery</a></li>
+                    <li><a href="/#contact">Contact us</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Cold-Chain Hours</h3>
+                <ul>
+                    <li>Mon – Sun: 10:00 AM – 11:30 PM</li>
+                    <li>Andheri East Cold-Chain Hub</li>
+                    <li>Mumbai · 400053 &amp; nearby</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 FrostBite Creamery. Crafted fresh every day.</p>
+        </div>
+    </footer>
+
+    <script src="dist/style.js"></script>
+</body>
+</html>

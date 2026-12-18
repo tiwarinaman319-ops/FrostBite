@@ -1,0 +1,4725 @@
+{
+  "dataset_name": "FrostBite Creamery Synthetic Demo Catalog",
+  "currency": "INR",
+  "seed": 20261214,
+  "is_demo": true,
+  "warning": "Synthetic demo content only. Fictional example; verify before any real-world use.",
+  "products": [
+    {
+      "product_id": "prod-vanilla-bean",
+      "name": "Vanilla Bean",
+      "category_id": "classic",
+      "price_inr": 149,
+      "currency": "INR",
+      "description": "A mellow vanilla profile with tiny-speck style cues.",
+      "flavor_profile": "vanilla, creamy, mellow",
+      "ingredients": [
+        "cream",
+        "milk",
+        "sugar",
+        "vanilla"
+      ],
+      "allergens": [
+        "milk"
+      ],
+      "dietary_tags": [
+        "vegetarian"
+      ],
+      "synonyms": [
+        "classic vanilla",
+        "plain vanilla",
+        "vanilla"
+      ],
+      "search_text": "vanilla bean classic a mellow vanilla profile with tiny-speck style cues. vanilla, creamy, mellow vanilla plain vanilla classic vanilla vegetarian milk cream sugar vanilla",
+      "seasonal": false,
+      "is_demo": true,
+      "demo_note": "Synthetic demo content only. Fictional example; verify before any real-world use.",
+      "variants": [
+        {
+          "variant_id": "prod-vanilla-bean-mini",
+          "product_id": "prod-vanilla-bean",
+          "sku": "FB-DEMO-VANILLA-BEAN-MINI",
+          "size_label": "Mini cup",
+          "quantity_ml": 100,
+          "price_inr": 90,
+          "currency": "INR",
+          "stock_qty": 10,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-vanilla-bean-regular",
+          "product_id": "prod-vanilla-bean",
+          "sku": "FB-DEMO-VANILLA-BEAN-REGULAR",
+          "size_label": "Regular tub",
+          "quantity_ml": 250,
+          "price_inr": 149,
+          "currency": "INR",
+          "stock_qty": 19,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-vanilla-bean-share",
+          "product_id": "prod-vanilla-bean",
+          "sku": "FB-DEMO-VANILLA-BEAN-SHARE",
+          "size_label": "Share tub",
+          "quantity_ml": 500,
+          "price_inr": 265,
+          "currency": "INR",
+          "stock_qty": 12,
+          "is_demo": true
+        }
+      ]
+    },
+    {
+      "product_id": "prod-salted-caramel",
+      "name": "Salted Caramel",
+      "category_id": "classic",
+      "price_inr": 169,
+      "currency": "INR",
+      "description": "A buttery caramel concept balanced with a light salt note.",
+      "flavor_profile": "caramel, buttery, sweet-salty",
+      "ingredients": [
+        "caramel",
+        "cream",
+        "milk",
+        "salt",
+        "sugar"
+      ],
+      "allergens": [
+        "milk"
+      ],
+      "dietary_tags": [
+        "vegetarian"
+      ],
+      "synonyms": [
+        "caramel",
+        "salt caramel",
+        "sea salt caramel"
+      ],
+      "search_text": "salted caramel classic a buttery caramel concept balanced with a light salt note. caramel, buttery, sweet-salty salt caramel sea salt caramel caramel vegetarian milk cream sugar caramel salt",
+      "seasonal": false,
+      "is_demo": true,
+      "demo_note": "Synthetic demo content only. Fictional example; verify before any real-world use.",
+      "variants": [
+        {
+          "variant_id": "prod-salted-caramel-mini",
+          "product_id": "prod-salted-caramel",
+          "sku": "FB-DEMO-SALTED-CARAMEL-MINI",
+          "size_label": "Mini cup",
+          "quantity_ml": 100,
+          "price_inr": 105,
+          "currency": "INR",
+          "stock_qty": 27,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-salted-caramel-regular",
+          "product_id": "prod-salted-caramel",
+          "sku": "FB-DEMO-SALTED-CARAMEL-REGULAR",
+          "size_label": "Regular tub",
+          "quantity_ml": 250,
+          "price_inr": 169,
+          "currency": "INR",
+          "stock_qty": 31,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-salted-caramel-share",
+          "product_id": "prod-salted-caramel",
+          "sku": "FB-DEMO-SALTED-CARAMEL-SHARE",
+          "size_label": "Share tub",
+          "quantity_ml": 500,
+          "price_inr": 300,
+          "currency": "INR",
+          "stock_qty": 9,
+          "is_demo": true
+        }
+      ]
+    },
+    {
+      "product_id": "prod-berry-swirl",
+      "name": "Berry Swirl",
+      "category_id": "fruit",
+      "price_inr": 159,
+      "currency": "INR",
+      "description": "A berry-forward base with a tart fruit ripple concept.",
+      "flavor_profile": "berry, tart, fruity",
+      "ingredients": [
+        "cream",
+        "milk",
+        "mixed berries",
+        "sugar"
+      ],
+      "allergens": [
+        "milk"
+      ],
+      "dietary_tags": [
+        "vegetarian"
+      ],
+      "synonyms": [
+        "berries",
+        "berry ripple",
+        "mixed berry"
+      ],
+      "search_text": "berry swirl fruit a berry-forward base with a tart fruit ripple concept. berry, tart, fruity mixed berry berries berry ripple vegetarian milk cream sugar mixed berries",
+      "seasonal": false,
+      "is_demo": true,
+      "demo_note": "Synthetic demo content only. Fictional example; verify before any real-world use.",
+      "variants": [
+        {
+          "variant_id": "prod-berry-swirl-mini",
+          "product_id": "prod-berry-swirl",
+          "sku": "FB-DEMO-BERRY-SWIRL-MINI",
+          "size_label": "Mini cup",
+          "quantity_ml": 100,
+          "price_inr": 100,
+          "currency": "INR",
+          "stock_qty": 23,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-berry-swirl-regular",
+          "product_id": "prod-berry-swirl",
+          "sku": "FB-DEMO-BERRY-SWIRL-REGULAR",
+          "size_label": "Regular tub",
+          "quantity_ml": 250,
+          "price_inr": 159,
+          "currency": "INR",
+          "stock_qty": 4,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-berry-swirl-share",
+          "product_id": "prod-berry-swirl",
+          "sku": "FB-DEMO-BERRY-SWIRL-SHARE",
+          "size_label": "Share tub",
+          "quantity_ml": 500,
+          "price_inr": 285,
+          "currency": "INR",
+          "stock_qty": 26,
+          "is_demo": true
+        }
+      ]
+    },
+    {
+      "product_id": "prod-belgian-waffle",
+      "name": "Belgian Waffle",
+      "category_id": "classic",
+      "price_inr": 159,
+      "currency": "INR",
+      "description": "A fresh classic flavour concept inspired by belgian waffle.",
+      "flavor_profile": "belgian waffle, classic, comforting",
+      "ingredients": [
+        "cream",
+        "milk",
+        "sugar"
+      ],
+      "allergens": [
+        "milk"
+      ],
+      "dietary_tags": [
+        "vegetarian"
+      ],
+      "synonyms": [
+        "belgian waffle",
+        "belgianwaffle",
+        "classic"
+      ],
+      "search_text": "belgian waffle classic a fresh classic flavour concept inspired by belgian waffle. belgian waffle, classic, comforting belgian waffle belgianwaffle classic vegetarian milk cream sugar",
+      "seasonal": false,
+      "is_demo": true,
+      "demo_note": "Synthetic demo content only. Fictional example; verify before any real-world use.",
+      "variants": [
+        {
+          "variant_id": "prod-belgian-waffle-mini",
+          "product_id": "prod-belgian-waffle",
+          "sku": "FB-DEMO-BELGIAN-WAFFLE-MINI",
+          "size_label": "Mini cup",
+          "quantity_ml": 100,
+          "price_inr": 100,
+          "currency": "INR",
+          "stock_qty": 8,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-belgian-waffle-regular",
+          "product_id": "prod-belgian-waffle",
+          "sku": "FB-DEMO-BELGIAN-WAFFLE-REGULAR",
+          "size_label": "Regular tub",
+          "quantity_ml": 250,
+          "price_inr": 159,
+          "currency": "INR",
+          "stock_qty": 9,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-belgian-waffle-share",
+          "product_id": "prod-belgian-waffle",
+          "sku": "FB-DEMO-BELGIAN-WAFFLE-SHARE",
+          "size_label": "Share tub",
+          "quantity_ml": 500,
+          "price_inr": 285,
+          "currency": "INR",
+          "stock_qty": 13,
+          "is_demo": true
+        }
+      ]
+    },
+    {
+      "product_id": "prod-coffee-cream",
+      "name": "Coffee Cream",
+      "category_id": "classic",
+      "price_inr": 159,
+      "currency": "INR",
+      "description": "A smooth classic flavour concept inspired by coffee cream.",
+      "flavor_profile": "coffee cream, classic, rich",
+      "ingredients": [
+        "cream",
+        "milk",
+        "sugar"
+      ],
+      "allergens": [
+        "milk"
+      ],
+      "dietary_tags": [
+        "vegetarian"
+      ],
+      "synonyms": [
+        "classic",
+        "coffee cream",
+        "coffeecream"
+      ],
+      "search_text": "coffee cream classic a smooth classic flavour concept inspired by coffee cream. coffee cream, classic, rich coffee cream coffeecream classic vegetarian milk cream sugar",
+      "seasonal": false,
+      "is_demo": true,
+      "demo_note": "Synthetic demo content only. Fictional example; verify before any real-world use.",
+      "variants": [
+        {
+          "variant_id": "prod-coffee-cream-mini",
+          "product_id": "prod-coffee-cream",
+          "sku": "FB-DEMO-COFFEE-CREAM-MINI",
+          "size_label": "Mini cup",
+          "quantity_ml": 100,
+          "price_inr": 100,
+          "currency": "INR",
+          "stock_qty": 8,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-coffee-cream-regular",
+          "product_id": "prod-coffee-cream",
+          "sku": "FB-DEMO-COFFEE-CREAM-REGULAR",
+          "size_label": "Regular tub",
+          "quantity_ml": 250,
+          "price_inr": 159,
+          "currency": "INR",
+          "stock_qty": 12,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-coffee-cream-share",
+          "product_id": "prod-coffee-cream",
+          "sku": "FB-DEMO-COFFEE-CREAM-SHARE",
+          "size_label": "Share tub",
+          "quantity_ml": 500,
+          "price_inr": 285,
+          "currency": "INR",
+          "stock_qty": 21,
+          "is_demo": true
+        }
+      ]
+    },
+    {
+      "product_id": "prod-cookies-and-cream",
+      "name": "Cookies and Cream",
+      "category_id": "classic",
+      "price_inr": 174,
+      "currency": "INR",
+      "description": "A bright classic flavour concept inspired by cookies and cream.",
+      "flavor_profile": "cookies and cream, classic, fresh",
+      "ingredients": [
+        "cream",
+        "milk",
+        "sugar"
+      ],
+      "allergens": [
+        "milk"
+      ],
+      "dietary_tags": [
+        "vegetarian"
+      ],
+      "synonyms": [
+        "classic",
+        "cookies and cream",
+        "cookiesandcream"
+      ],
+      "search_text": "cookies and cream classic a bright classic flavour concept inspired by cookies and cream. cookies and cream, classic, fresh cookies and cream cookiesandcream classic vegetarian milk cream sugar",
+      "seasonal": false,
+      "is_demo": true,
+      "demo_note": "Synthetic demo content only. Fictional example; verify before any real-world use.",
+      "variants": [
+        {
+          "variant_id": "prod-cookies-and-cream-mini",
+          "product_id": "prod-cookies-and-cream",
+          "sku": "FB-DEMO-COOKIES-AND-CREAM-MINI",
+          "size_label": "Mini cup",
+          "quantity_ml": 100,
+          "price_inr": 110,
+          "currency": "INR",
+          "stock_qty": 15,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-cookies-and-cream-regular",
+          "product_id": "prod-cookies-and-cream",
+          "sku": "FB-DEMO-COOKIES-AND-CREAM-REGULAR",
+          "size_label": "Regular tub",
+          "quantity_ml": 250,
+          "price_inr": 174,
+          "currency": "INR",
+          "stock_qty": 20,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-cookies-and-cream-share",
+          "product_id": "prod-cookies-and-cream",
+          "sku": "FB-DEMO-COOKIES-AND-CREAM-SHARE",
+          "size_label": "Share tub",
+          "quantity_ml": 500,
+          "price_inr": 310,
+          "currency": "INR",
+          "stock_qty": 30,
+          "is_demo": true
+        }
+      ]
+    },
+    {
+      "product_id": "prod-honeycomb-crunch",
+      "name": "Honeycomb Crunch",
+      "category_id": "classic",
+      "price_inr": 234,
+      "currency": "INR",
+      "description": "A smooth classic flavour concept inspired by honeycomb crunch.",
+      "flavor_profile": "honeycomb crunch, classic, silky",
+      "ingredients": [
+        "cream",
+        "milk",
+        "sugar"
+      ],
+      "allergens": [
+        "milk"
+      ],
+      "dietary_tags": [
+        "vegetarian"
+      ],
+      "synonyms": [
+        "classic",
+        "honeycomb crunch",
+        "honeycombcrunch"
+      ],
+      "search_text": "honeycomb crunch classic a smooth classic flavour concept inspired by honeycomb crunch. honeycomb crunch, classic, silky honeycomb crunch honeycombcrunch classic vegetarian milk cream sugar",
+      "seasonal": false,
+      "is_demo": true,
+      "demo_note": "Synthetic demo content only. Fictional example; verify before any real-world use.",
+      "variants": [
+        {
+          "variant_id": "prod-honeycomb-crunch-mini",
+          "product_id": "prod-honeycomb-crunch",
+          "sku": "FB-DEMO-HONEYCOMB-CRUNCH-MINI",
+          "size_label": "Mini cup",
+          "quantity_ml": 100,
+          "price_inr": 145,
+          "currency": "INR",
+          "stock_qty": 26,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-honeycomb-crunch-regular",
+          "product_id": "prod-honeycomb-crunch",
+          "sku": "FB-DEMO-HONEYCOMB-CRUNCH-REGULAR",
+          "size_label": "Regular tub",
+          "quantity_ml": 250,
+          "price_inr": 234,
+          "currency": "INR",
+          "stock_qty": 6,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-honeycomb-crunch-share",
+          "product_id": "prod-honeycomb-crunch",
+          "sku": "FB-DEMO-HONEYCOMB-CRUNCH-SHARE",
+          "size_label": "Share tub",
+          "quantity_ml": 500,
+          "price_inr": 415,
+          "currency": "INR",
+          "stock_qty": 15,
+          "is_demo": true
+        }
+      ]
+    },
+    {
+      "product_id": "prod-malted-milk",
+      "name": "Malted Milk",
+      "category_id": "classic",
+      "price_inr": 149,
+      "currency": "INR",
+      "description": "A bright classic flavour concept inspired by malted milk.",
+      "flavor_profile": "malted milk, classic, bright",
+      "ingredients": [
+        "cream",
+        "milk",
+        "sugar"
+      ],
+      "allergens": [
+        "milk"
+      ],
+      "dietary_tags": [
+        "vegetarian"
+      ],
+      "synonyms": [
+        "classic",
+        "malted milk",
+        "maltedmilk"
+      ],
+      "search_text": "malted milk classic a bright classic flavour concept inspired by malted milk. malted milk, classic, bright malted milk maltedmilk classic vegetarian milk cream sugar",
+      "seasonal": false,
+      "is_demo": true,
+      "demo_note": "Synthetic demo content only. Fictional example; verify before any real-world use.",
+      "variants": [
+        {
+          "variant_id": "prod-malted-milk-mini",
+          "product_id": "prod-malted-milk",
+          "sku": "FB-DEMO-MALTED-MILK-MINI",
+          "size_label": "Mini cup",
+          "quantity_ml": 100,
+          "price_inr": 90,
+          "currency": "INR",
+          "stock_qty": 32,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-malted-milk-regular",
+          "product_id": "prod-malted-milk",
+          "sku": "FB-DEMO-MALTED-MILK-REGULAR",
+          "size_label": "Regular tub",
+          "quantity_ml": 250,
+          "price_inr": 149,
+          "currency": "INR",
+          "stock_qty": 20,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-malted-milk-share",
+          "product_id": "prod-malted-milk",
+          "sku": "FB-DEMO-MALTED-MILK-SHARE",
+          "size_label": "Share tub",
+          "quantity_ml": 500,
+          "price_inr": 265,
+          "currency": "INR",
+          "stock_qty": 8,
+          "is_demo": true
+        }
+      ]
+    },
+    {
+      "product_id": "prod-strawberry-cheesecake",
+      "name": "Strawberry Cheesecake",
+      "category_id": "classic",
+      "price_inr": 239,
+      "currency": "INR",
+      "description": "A smooth classic flavour concept inspired by strawberry cheesecake.",
+      "flavor_profile": "strawberry cheesecake, classic, silky",
+      "ingredients": [
+        "cream",
+        "milk",
+        "sugar"
+      ],
+      "allergens": [
+        "milk"
+      ],
+      "dietary_tags": [
+        "vegetarian"
+      ],
+      "synonyms": [
+        "classic",
+        "strawberry cheesecake",
+        "strawberrycheesecake"
+      ],
+      "search_text": "strawberry cheesecake classic a smooth classic flavour concept inspired by strawberry cheesecake. strawberry cheesecake, classic, silky strawberry cheesecake strawberrycheesecake classic vegetarian milk cream sugar",
+      "seasonal": false,
+      "is_demo": true,
+      "demo_note": "Synthetic demo content only. Fictional example; verify before any real-world use.",
+      "variants": [
+        {
+          "variant_id": "prod-strawberry-cheesecake-mini",
+          "product_id": "prod-strawberry-cheesecake",
+          "sku": "FB-DEMO-STRAWBERRY-CHEESECAKE-MINI",
+          "size_label": "Mini cup",
+          "quantity_ml": 100,
+          "price_inr": 150,
+          "currency": "INR",
+          "stock_qty": 17,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-strawberry-cheesecake-regular",
+          "product_id": "prod-strawberry-cheesecake",
+          "sku": "FB-DEMO-STRAWBERRY-CHEESECAKE-REGULAR",
+          "size_label": "Regular tub",
+          "quantity_ml": 250,
+          "price_inr": 239,
+          "currency": "INR",
+          "stock_qty": 10,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-strawberry-cheesecake-share",
+          "product_id": "prod-strawberry-cheesecake",
+          "sku": "FB-DEMO-STRAWBERRY-CHEESECAKE-SHARE",
+          "size_label": "Share tub",
+          "quantity_ml": 500,
+          "price_inr": 425,
+          "currency": "INR",
+          "stock_qty": 30,
+          "is_demo": true
+        }
+      ]
+    },
+    {
+      "product_id": "prod-pistachio-kulfi",
+      "name": "Pistachio Kulfi",
+      "category_id": "classic",
+      "price_inr": 214,
+      "currency": "INR",
+      "description": "A toasty classic flavour concept inspired by pistachio kulfi.",
+      "flavor_profile": "pistachio kulfi, classic, bright",
+      "ingredients": [
+        "cream",
+        "milk",
+        "sugar"
+      ],
+      "allergens": [
+        "milk"
+      ],
+      "dietary_tags": [
+        "vegetarian"
+      ],
+      "synonyms": [
+        "classic",
+        "pistachio kulfi",
+        "pistachiokulfi"
+      ],
+      "search_text": "pistachio kulfi classic a toasty classic flavour concept inspired by pistachio kulfi. pistachio kulfi, classic, bright pistachio kulfi pistachiokulfi classic vegetarian milk cream sugar",
+      "seasonal": false,
+      "is_demo": true,
+      "demo_note": "Synthetic demo content only. Fictional example; verify before any real-world use.",
+      "variants": [
+        {
+          "variant_id": "prod-pistachio-kulfi-mini",
+          "product_id": "prod-pistachio-kulfi",
+          "sku": "FB-DEMO-PISTACHIO-KULFI-MINI",
+          "size_label": "Mini cup",
+          "quantity_ml": 100,
+          "price_inr": 135,
+          "currency": "INR",
+          "stock_qty": 27,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-pistachio-kulfi-regular",
+          "product_id": "prod-pistachio-kulfi",
+          "sku": "FB-DEMO-PISTACHIO-KULFI-REGULAR",
+          "size_label": "Regular tub",
+          "quantity_ml": 250,
+          "price_inr": 214,
+          "currency": "INR",
+          "stock_qty": 34,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-pistachio-kulfi-share",
+          "product_id": "prod-pistachio-kulfi",
+          "sku": "FB-DEMO-PISTACHIO-KULFI-SHARE",
+          "size_label": "Share tub",
+          "quantity_ml": 500,
+          "price_inr": 380,
+          "currency": "INR",
+          "stock_qty": 25,
+          "is_demo": true
+        }
+      ]
+    },
+    {
+      "product_id": "prod-butterscotch-crunch",
+      "name": "Butterscotch Crunch",
+      "category_id": "classic",
+      "price_inr": 174,
+      "currency": "INR",
+      "description": "A bright classic flavour concept inspired by butterscotch crunch.",
+      "flavor_profile": "butterscotch crunch, classic, toasty",
+      "ingredients": [
+        "cream",
+        "milk",
+        "sugar"
+      ],
+      "allergens": [
+        "milk"
+      ],
+      "dietary_tags": [
+        "vegetarian"
+      ],
+      "synonyms": [
+        "butterscotch crunch",
+        "butterscotchcrunch",
+        "classic"
+      ],
+      "search_text": "butterscotch crunch classic a bright classic flavour concept inspired by butterscotch crunch. butterscotch crunch, classic, toasty butterscotch crunch butterscotchcrunch classic vegetarian milk cream sugar",
+      "seasonal": false,
+      "is_demo": true,
+      "demo_note": "Synthetic demo content only. Fictional example; verify before any real-world use.",
+      "variants": [
+        {
+          "variant_id": "prod-butterscotch-crunch-mini",
+          "product_id": "prod-butterscotch-crunch",
+          "sku": "FB-DEMO-BUTTERSCOTCH-CRUNCH-MINI",
+          "size_label": "Mini cup",
+          "quantity_ml": 100,
+          "price_inr": 110,
+          "currency": "INR",
+          "stock_qty": 34,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-butterscotch-crunch-regular",
+          "product_id": "prod-butterscotch-crunch",
+          "sku": "FB-DEMO-BUTTERSCOTCH-CRUNCH-REGULAR",
+          "size_label": "Regular tub",
+          "quantity_ml": 250,
+          "price_inr": 174,
+          "currency": "INR",
+          "stock_qty": 17,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-butterscotch-crunch-share",
+          "product_id": "prod-butterscotch-crunch",
+          "sku": "FB-DEMO-BUTTERSCOTCH-CRUNCH-SHARE",
+          "size_label": "Share tub",
+          "quantity_ml": 500,
+          "price_inr": 310,
+          "currency": "INR",
+          "stock_qty": 4,
+          "is_demo": true
+        }
+      ]
+    },
+    {
+      "product_id": "prod-brown-bread",
+      "name": "Brown Bread",
+      "category_id": "classic",
+      "price_inr": 149,
+      "currency": "INR",
+      "description": "A silky classic flavour concept inspired by brown bread.",
+      "flavor_profile": "brown bread, classic, smooth",
+      "ingredients": [
+        "cream",
+        "milk",
+        "sugar"
+      ],
+      "allergens": [
+        "milk"
+      ],
+      "dietary_tags": [
+        "vegetarian"
+      ],
+      "synonyms": [
+        "brown bread",
+        "brownbread",
+        "classic"
+      ],
+      "search_text": "brown bread classic a silky classic flavour concept inspired by brown bread. brown bread, classic, smooth brown bread brownbread classic vegetarian milk cream sugar",
+      "seasonal": false,
+      "is_demo": true,
+      "demo_note": "Synthetic demo content only. Fictional example; verify before any real-world use.",
+      "variants": [
+        {
+          "variant_id": "prod-brown-bread-mini",
+          "product_id": "prod-brown-bread",
+          "sku": "FB-DEMO-BROWN-BREAD-MINI",
+          "size_label": "Mini cup",
+          "quantity_ml": 100,
+          "price_inr": 90,
+          "currency": "INR",
+          "stock_qty": 7,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-brown-bread-regular",
+          "product_id": "prod-brown-bread",
+          "sku": "FB-DEMO-BROWN-BREAD-REGULAR",
+          "size_label": "Regular tub",
+          "quantity_ml": 250,
+          "price_inr": 149,
+          "currency": "INR",
+          "stock_qty": 8,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-brown-bread-share",
+          "product_id": "prod-brown-bread",
+          "sku": "FB-DEMO-BROWN-BREAD-SHARE",
+          "size_label": "Share tub",
+          "quantity_ml": 500,
+          "price_inr": 265,
+          "currency": "INR",
+          "stock_qty": 23,
+          "is_demo": true
+        }
+      ]
+    },
+    {
+      "product_id": "prod-malai-kulfi",
+      "name": "Malai Kulfi",
+      "category_id": "classic",
+      "price_inr": 179,
+      "currency": "INR",
+      "description": "A rich classic flavour concept inspired by malai kulfi.",
+      "flavor_profile": "malai kulfi, classic, lively",
+      "ingredients": [
+        "cream",
+        "milk",
+        "sugar"
+      ],
+      "allergens": [
+        "milk"
+      ],
+      "dietary_tags": [
+        "vegetarian"
+      ],
+      "synonyms": [
+        "classic",
+        "malai kulfi",
+        "malaikulfi"
+      ],
+      "search_text": "malai kulfi classic a rich classic flavour concept inspired by malai kulfi. malai kulfi, classic, lively malai kulfi malaikulfi classic vegetarian milk cream sugar",
+      "seasonal": false,
+      "is_demo": true,
+      "demo_note": "Synthetic demo content only. Fictional example; verify before any real-world use.",
+      "variants": [
+        {
+          "variant_id": "prod-malai-kulfi-mini",
+          "product_id": "prod-malai-kulfi",
+          "sku": "FB-DEMO-MALAI-KULFI-MINI",
+          "size_label": "Mini cup",
+          "quantity_ml": 100,
+          "price_inr": 110,
+          "currency": "INR",
+          "stock_qty": 17,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-malai-kulfi-regular",
+          "product_id": "prod-malai-kulfi",
+          "sku": "FB-DEMO-MALAI-KULFI-REGULAR",
+          "size_label": "Regular tub",
+          "quantity_ml": 250,
+          "price_inr": 179,
+          "currency": "INR",
+          "stock_qty": 27,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-malai-kulfi-share",
+          "product_id": "prod-malai-kulfi",
+          "sku": "FB-DEMO-MALAI-KULFI-SHARE",
+          "size_label": "Share tub",
+          "quantity_ml": 500,
+          "price_inr": 320,
+          "currency": "INR",
+          "stock_qty": 23,
+          "is_demo": true
+        }
+      ]
+    },
+    {
+      "product_id": "prod-black-currant-cream",
+      "name": "Black Currant Cream",
+      "category_id": "classic",
+      "price_inr": 164,
+      "currency": "INR",
+      "description": "A comforting classic flavour concept inspired by black currant cream.",
+      "flavor_profile": "black currant cream, classic, crunchy",
+      "ingredients": [
+        "cream",
+        "milk",
+        "sugar"
+      ],
+      "allergens": [
+        "milk"
+      ],
+      "dietary_tags": [
+        "vegetarian"
+      ],
+      "synonyms": [
+        "black currant cream",
+        "blackcurrantcream",
+        "classic"
+      ],
+      "search_text": "black currant cream classic a comforting classic flavour concept inspired by black currant cream. black currant cream, classic, crunchy black currant cream blackcurrantcream classic vegetarian milk cream sugar",
+      "seasonal": false,
+      "is_demo": true,
+      "demo_note": "Synthetic demo content only. Fictional example; verify before any real-world use.",
+      "variants": [
+        {
+          "variant_id": "prod-black-currant-cream-mini",
+          "product_id": "prod-black-currant-cream",
+          "sku": "FB-DEMO-BLACK-CURRANT-CREAM-MINI",
+          "size_label": "Mini cup",
+          "quantity_ml": 100,
+          "price_inr": 100,
+          "currency": "INR",
+          "stock_qty": 12,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-black-currant-cream-regular",
+          "product_id": "prod-black-currant-cream",
+          "sku": "FB-DEMO-BLACK-CURRANT-CREAM-REGULAR",
+          "size_label": "Regular tub",
+          "quantity_ml": 250,
+          "price_inr": 164,
+          "currency": "INR",
+          "stock_qty": 31,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-black-currant-cream-share",
+          "product_id": "prod-black-currant-cream",
+          "sku": "FB-DEMO-BLACK-CURRANT-CREAM-SHARE",
+          "size_label": "Share tub",
+          "quantity_ml": 500,
+          "price_inr": 290,
+          "currency": "INR",
+          "stock_qty": 33,
+          "is_demo": true
+        }
+      ]
+    },
+    {
+      "product_id": "prod-masala-chai",
+      "name": "Masala Chai",
+      "category_id": "classic",
+      "price_inr": 179,
+      "currency": "INR",
+      "description": "A toasty classic flavour concept inspired by masala chai.",
+      "flavor_profile": "masala chai, classic, fresh",
+      "ingredients": [
+        "cream",
+        "milk",
+        "sugar"
+      ],
+      "allergens": [
+        "milk"
+      ],
+      "dietary_tags": [
+        "vegetarian"
+      ],
+      "synonyms": [
+        "classic",
+        "masala chai",
+        "masalachai"
+      ],
+      "search_text": "masala chai classic a toasty classic flavour concept inspired by masala chai. masala chai, classic, fresh masala chai masalachai classic vegetarian milk cream sugar",
+      "seasonal": false,
+      "is_demo": true,
+      "demo_note": "Synthetic demo content only. Fictional example; verify before any real-world use.",
+      "variants": [
+        {
+          "variant_id": "prod-masala-chai-mini",
+          "product_id": "prod-masala-chai",
+          "sku": "FB-DEMO-MASALA-CHAI-MINI",
+          "size_label": "Mini cup",
+          "quantity_ml": 100,
+          "price_inr": 110,
+          "currency": "INR",
+          "stock_qty": 21,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-masala-chai-regular",
+          "product_id": "prod-masala-chai",
+          "sku": "FB-DEMO-MASALA-CHAI-REGULAR",
+          "size_label": "Regular tub",
+          "quantity_ml": 250,
+          "price_inr": 179,
+          "currency": "INR",
+          "stock_qty": 9,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-masala-chai-share",
+          "product_id": "prod-masala-chai",
+          "sku": "FB-DEMO-MASALA-CHAI-SHARE",
+          "size_label": "Share tub",
+          "quantity_ml": 500,
+          "price_inr": 320,
+          "currency": "INR",
+          "stock_qty": 21,
+          "is_demo": true
+        }
+      ]
+    },
+    {
+      "product_id": "prod-mango-sorbet",
+      "name": "Mango Sorbet",
+      "category_id": "fruit",
+      "price_inr": 154,
+      "currency": "INR",
+      "description": "A fresh fruit flavour concept inspired by mango sorbet.",
+      "flavor_profile": "mango sorbet, fruit, aromatic",
+      "ingredients": [
+        "fruit puree",
+        "mango",
+        "sugar",
+        "water"
+      ],
+      "allergens": [],
+      "dietary_tags": [
+        "vegetarian"
+      ],
+      "synonyms": [
+        "fruit",
+        "mango sorbet",
+        "mangosorbet"
+      ],
+      "search_text": "mango sorbet fruit a fresh fruit flavour concept inspired by mango sorbet. mango sorbet, fruit, aromatic mango sorbet mangosorbet fruit vegetarian fruit puree sugar water mango",
+      "seasonal": false,
+      "is_demo": true,
+      "demo_note": "Synthetic demo content only. Fictional example; verify before any real-world use.",
+      "variants": [
+        {
+          "variant_id": "prod-mango-sorbet-mini",
+          "product_id": "prod-mango-sorbet",
+          "sku": "FB-DEMO-MANGO-SORBET-MINI",
+          "size_label": "Mini cup",
+          "quantity_ml": 100,
+          "price_inr": 95,
+          "currency": "INR",
+          "stock_qty": 33,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-mango-sorbet-regular",
+          "product_id": "prod-mango-sorbet",
+          "sku": "FB-DEMO-MANGO-SORBET-REGULAR",
+          "size_label": "Regular tub",
+          "quantity_ml": 250,
+          "price_inr": 154,
+          "currency": "INR",
+          "stock_qty": 32,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-mango-sorbet-share",
+          "product_id": "prod-mango-sorbet",
+          "sku": "FB-DEMO-MANGO-SORBET-SHARE",
+          "size_label": "Share tub",
+          "quantity_ml": 500,
+          "price_inr": 275,
+          "currency": "INR",
+          "stock_qty": 12,
+          "is_demo": true
+        }
+      ]
+    },
+    {
+      "product_id": "prod-alphonso-mango",
+      "name": "Alphonso Mango",
+      "category_id": "fruit",
+      "price_inr": 179,
+      "currency": "INR",
+      "description": "A lively fruit flavour concept inspired by alphonso mango.",
+      "flavor_profile": "alphonso mango, fruit, comforting",
+      "ingredients": [
+        "alphonso",
+        "fruit puree",
+        "sugar",
+        "water"
+      ],
+      "allergens": [],
+      "dietary_tags": [
+        "vegetarian"
+      ],
+      "synonyms": [
+        "alphonso mango",
+        "alphonsomango",
+        "fruit"
+      ],
+      "search_text": "alphonso mango fruit a lively fruit flavour concept inspired by alphonso mango. alphonso mango, fruit, comforting alphonso mango alphonsomango fruit vegetarian fruit puree sugar water alphonso",
+      "seasonal": false,
+      "is_demo": true,
+      "demo_note": "Synthetic demo content only. Fictional example; verify before any real-world use.",
+      "variants": [
+        {
+          "variant_id": "prod-alphonso-mango-mini",
+          "product_id": "prod-alphonso-mango",
+          "sku": "FB-DEMO-ALPHONSO-MANGO-MINI",
+          "size_label": "Mini cup",
+          "quantity_ml": 100,
+          "price_inr": 110,
+          "currency": "INR",
+          "stock_qty": 27,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-alphonso-mango-regular",
+          "product_id": "prod-alphonso-mango",
+          "sku": "FB-DEMO-ALPHONSO-MANGO-REGULAR",
+          "size_label": "Regular tub",
+          "quantity_ml": 250,
+          "price_inr": 179,
+          "currency": "INR",
+          "stock_qty": 18,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-alphonso-mango-share",
+          "product_id": "prod-alphonso-mango",
+          "sku": "FB-DEMO-ALPHONSO-MANGO-SHARE",
+          "size_label": "Share tub",
+          "quantity_ml": 500,
+          "price_inr": 320,
+          "currency": "INR",
+          "stock_qty": 10,
+          "is_demo": true
+        }
+      ]
+    },
+    {
+      "product_id": "prod-lemon-zest",
+      "name": "Lemon Zest",
+      "category_id": "fruit",
+      "price_inr": 174,
+      "currency": "INR",
+      "description": "A toasty fruit flavour concept inspired by lemon zest.",
+      "flavor_profile": "lemon zest, fruit, rich",
+      "ingredients": [
+        "fruit puree",
+        "lemon",
+        "sugar",
+        "water"
+      ],
+      "allergens": [],
+      "dietary_tags": [
+        "vegetarian"
+      ],
+      "synonyms": [
+        "fruit",
+        "lemon zest",
+        "lemonzest"
+      ],
+      "search_text": "lemon zest fruit a toasty fruit flavour concept inspired by lemon zest. lemon zest, fruit, rich lemon zest lemonzest fruit vegetarian fruit puree sugar water lemon",
+      "seasonal": false,
+      "is_demo": true,
+      "demo_note": "Synthetic demo content only. Fictional example; verify before any real-world use.",
+      "variants": [
+        {
+          "variant_id": "prod-lemon-zest-mini",
+          "product_id": "prod-lemon-zest",
+          "sku": "FB-DEMO-LEMON-ZEST-MINI",
+          "size_label": "Mini cup",
+          "quantity_ml": 100,
+          "price_inr": 110,
+          "currency": "INR",
+          "stock_qty": 25,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-lemon-zest-regular",
+          "product_id": "prod-lemon-zest",
+          "sku": "FB-DEMO-LEMON-ZEST-REGULAR",
+          "size_label": "Regular tub",
+          "quantity_ml": 250,
+          "price_inr": 174,
+          "currency": "INR",
+          "stock_qty": 8,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-lemon-zest-share",
+          "product_id": "prod-lemon-zest",
+          "sku": "FB-DEMO-LEMON-ZEST-SHARE",
+          "size_label": "Share tub",
+          "quantity_ml": 500,
+          "price_inr": 310,
+          "currency": "INR",
+          "stock_qty": 17,
+          "is_demo": true
+        }
+      ]
+    },
+    {
+      "product_id": "prod-peach-melba",
+      "name": "Peach Melba",
+      "category_id": "fruit",
+      "price_inr": 229,
+      "currency": "INR",
+      "description": "A aromatic fruit flavour concept inspired by peach melba.",
+      "flavor_profile": "peach melba, fruit, bright",
+      "ingredients": [
+        "fruit puree",
+        "peach",
+        "sugar",
+        "water"
+      ],
+      "allergens": [],
+      "dietary_tags": [
+        "vegetarian"
+      ],
+      "synonyms": [
+        "fruit",
+        "peach melba",
+        "peachmelba"
+      ],
+      "search_text": "peach melba fruit a aromatic fruit flavour concept inspired by peach melba. peach melba, fruit, bright peach melba peachmelba fruit vegetarian fruit puree sugar water peach",
+      "seasonal": false,
+      "is_demo": true,
+      "demo_note": "Synthetic demo content only. Fictional example; verify before any real-world use.",
+      "variants": [
+        {
+          "variant_id": "prod-peach-melba-mini",
+          "product_id": "prod-peach-melba",
+          "sku": "FB-DEMO-PEACH-MELBA-MINI",
+          "size_label": "Mini cup",
+          "quantity_ml": 100,
+          "price_inr": 140,
+          "currency": "INR",
+          "stock_qty": 30,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-peach-melba-regular",
+          "product_id": "prod-peach-melba",
+          "sku": "FB-DEMO-PEACH-MELBA-REGULAR",
+          "size_label": "Regular tub",
+          "quantity_ml": 250,
+          "price_inr": 229,
+          "currency": "INR",
+          "stock_qty": 11,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-peach-melba-share",
+          "product_id": "prod-peach-melba",
+          "sku": "FB-DEMO-PEACH-MELBA-SHARE",
+          "size_label": "Share tub",
+          "quantity_ml": 500,
+          "price_inr": 410,
+          "currency": "INR",
+          "stock_qty": 17,
+          "is_demo": true
+        }
+      ]
+    },
+    {
+      "product_id": "prod-watermelon-mint",
+      "name": "Watermelon Mint",
+      "category_id": "fruit",
+      "price_inr": 234,
+      "currency": "INR",
+      "description": "A fresh fruit flavour concept inspired by watermelon mint.",
+      "flavor_profile": "watermelon mint, fruit, toasty",
+      "ingredients": [
+        "fruit puree",
+        "sugar",
+        "water",
+        "watermelon"
+      ],
+      "allergens": [],
+      "dietary_tags": [
+        "vegetarian"
+      ],
+      "synonyms": [
+        "fruit",
+        "watermelon mint",
+        "watermelonmint"
+      ],
+      "search_text": "watermelon mint fruit a fresh fruit flavour concept inspired by watermelon mint. watermelon mint, fruit, toasty watermelon mint watermelonmint fruit vegetarian fruit puree sugar water watermelon",
+      "seasonal": false,
+      "is_demo": true,
+      "demo_note": "Synthetic demo content only. Fictional example; verify before any real-world use.",
+      "variants": [
+        {
+          "variant_id": "prod-watermelon-mint-mini",
+          "product_id": "prod-watermelon-mint",
+          "sku": "FB-DEMO-WATERMELON-MINT-MINI",
+          "size_label": "Mini cup",
+          "quantity_ml": 100,
+          "price_inr": 145,
+          "currency": "INR",
+          "stock_qty": 21,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-watermelon-mint-regular",
+          "product_id": "prod-watermelon-mint",
+          "sku": "FB-DEMO-WATERMELON-MINT-REGULAR",
+          "size_label": "Regular tub",
+          "quantity_ml": 250,
+          "price_inr": 234,
+          "currency": "INR",
+          "stock_qty": 10,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-watermelon-mint-share",
+          "product_id": "prod-watermelon-mint",
+          "sku": "FB-DEMO-WATERMELON-MINT-SHARE",
+          "size_label": "Share tub",
+          "quantity_ml": 500,
+          "price_inr": 415,
+          "currency": "INR",
+          "stock_qty": 21,
+          "is_demo": true
+        }
+      ]
+    },
+    {
+      "product_id": "prod-guava-chilli",
+      "name": "Guava Chilli",
+      "category_id": "fruit",
+      "price_inr": 204,
+      "currency": "INR",
+      "description": "A comforting fruit flavour concept inspired by guava chilli.",
+      "flavor_profile": "guava chilli, fruit, lively",
+      "ingredients": [
+        "fruit puree",
+        "guava",
+        "sugar",
+        "water"
+      ],
+      "allergens": [],
+      "dietary_tags": [
+        "vegetarian"
+      ],
+      "synonyms": [
+        "fruit",
+        "guava chilli",
+        "guavachilli"
+      ],
+      "search_text": "guava chilli fruit a comforting fruit flavour concept inspired by guava chilli. guava chilli, fruit, lively guava chilli guavachilli fruit vegetarian fruit puree sugar water guava",
+      "seasonal": false,
+      "is_demo": true,
+      "demo_note": "Synthetic demo content only. Fictional example; verify before any real-world use.",
+      "variants": [
+        {
+          "variant_id": "prod-guava-chilli-mini",
+          "product_id": "prod-guava-chilli",
+          "sku": "FB-DEMO-GUAVA-CHILLI-MINI",
+          "size_label": "Mini cup",
+          "quantity_ml": 100,
+          "price_inr": 125,
+          "currency": "INR",
+          "stock_qty": 8,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-guava-chilli-regular",
+          "product_id": "prod-guava-chilli",
+          "sku": "FB-DEMO-GUAVA-CHILLI-REGULAR",
+          "size_label": "Regular tub",
+          "quantity_ml": 250,
+          "price_inr": 204,
+          "currency": "INR",
+          "stock_qty": 35,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-guava-chilli-share",
+          "product_id": "prod-guava-chilli",
+          "sku": "FB-DEMO-GUAVA-CHILLI-SHARE",
+          "size_label": "Share tub",
+          "quantity_ml": 500,
+          "price_inr": 365,
+          "currency": "INR",
+          "stock_qty": 26,
+          "is_demo": true
+        }
+      ]
+    },
+    {
+      "product_id": "prod-pineapple-coconut",
+      "name": "Pineapple Coconut",
+      "category_id": "fruit",
+      "price_inr": 154,
+      "currency": "INR",
+      "description": "A rich fruit flavour concept inspired by pineapple coconut.",
+      "flavor_profile": "pineapple coconut, fruit, silky",
+      "ingredients": [
+        "fruit puree",
+        "pineapple",
+        "sugar",
+        "water"
+      ],
+      "allergens": [],
+      "dietary_tags": [
+        "vegetarian"
+      ],
+      "synonyms": [
+        "fruit",
+        "pineapple coconut",
+        "pineapplecoconut"
+      ],
+      "search_text": "pineapple coconut fruit a rich fruit flavour concept inspired by pineapple coconut. pineapple coconut, fruit, silky pineapple coconut pineapplecoconut fruit vegetarian fruit puree sugar water pineapple",
+      "seasonal": false,
+      "is_demo": true,
+      "demo_note": "Synthetic demo content only. Fictional example; verify before any real-world use.",
+      "variants": [
+        {
+          "variant_id": "prod-pineapple-coconut-mini",
+          "product_id": "prod-pineapple-coconut",
+          "sku": "FB-DEMO-PINEAPPLE-COCONUT-MINI",
+          "size_label": "Mini cup",
+          "quantity_ml": 100,
+          "price_inr": 95,
+          "currency": "INR",
+          "stock_qty": 20,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-pineapple-coconut-regular",
+          "product_id": "prod-pineapple-coconut",
+          "sku": "FB-DEMO-PINEAPPLE-COCONUT-REGULAR",
+          "size_label": "Regular tub",
+          "quantity_ml": 250,
+          "price_inr": 154,
+          "currency": "INR",
+          "stock_qty": 27,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-pineapple-coconut-share",
+          "product_id": "prod-pineapple-coconut",
+          "sku": "FB-DEMO-PINEAPPLE-COCONUT-SHARE",
+          "size_label": "Share tub",
+          "quantity_ml": 500,
+          "price_inr": 275,
+          "currency": "INR",
+          "stock_qty": 20,
+          "is_demo": true
+        }
+      ]
+    },
+    {
+      "product_id": "prod-lychee-rose",
+      "name": "Lychee Rose",
+      "category_id": "fruit",
+      "price_inr": 199,
+      "currency": "INR",
+      "description": "A toasty fruit flavour concept inspired by lychee rose.",
+      "flavor_profile": "lychee rose, fruit, comforting",
+      "ingredients": [
+        "fruit puree",
+        "lychee",
+        "sugar",
+        "water"
+      ],
+      "allergens": [],
+      "dietary_tags": [
+        "vegetarian"
+      ],
+      "synonyms": [
+        "fruit",
+        "lychee rose",
+        "lycheerose"
+      ],
+      "search_text": "lychee rose fruit a toasty fruit flavour concept inspired by lychee rose. lychee rose, fruit, comforting lychee rose lycheerose fruit vegetarian fruit puree sugar water lychee",
+      "seasonal": false,
+      "is_demo": true,
+      "demo_note": "Synthetic demo content only. Fictional example; verify before any real-world use.",
+      "variants": [
+        {
+          "variant_id": "prod-lychee-rose-mini",
+          "product_id": "prod-lychee-rose",
+          "sku": "FB-DEMO-LYCHEE-ROSE-MINI",
+          "size_label": "Mini cup",
+          "quantity_ml": 100,
+          "price_inr": 125,
+          "currency": "INR",
+          "stock_qty": 22,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-lychee-rose-regular",
+          "product_id": "prod-lychee-rose",
+          "sku": "FB-DEMO-LYCHEE-ROSE-REGULAR",
+          "size_label": "Regular tub",
+          "quantity_ml": 250,
+          "price_inr": 199,
+          "currency": "INR",
+          "stock_qty": 17,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-lychee-rose-share",
+          "product_id": "prod-lychee-rose",
+          "sku": "FB-DEMO-LYCHEE-ROSE-SHARE",
+          "size_label": "Share tub",
+          "quantity_ml": 500,
+          "price_inr": 355,
+          "currency": "INR",
+          "stock_qty": 7,
+          "is_demo": true
+        }
+      ]
+    },
+    {
+      "product_id": "prod-jamun-sorbet",
+      "name": "Jamun Sorbet",
+      "category_id": "fruit",
+      "price_inr": 159,
+      "currency": "INR",
+      "description": "A toasty fruit flavour concept inspired by jamun sorbet.",
+      "flavor_profile": "jamun sorbet, fruit, smooth",
+      "ingredients": [
+        "fruit puree",
+        "jamun",
+        "sugar",
+        "water"
+      ],
+      "allergens": [],
+      "dietary_tags": [
+        "vegetarian"
+      ],
+      "synonyms": [
+        "fruit",
+        "jamun sorbet",
+        "jamunsorbet"
+      ],
+      "search_text": "jamun sorbet fruit a toasty fruit flavour concept inspired by jamun sorbet. jamun sorbet, fruit, smooth jamun sorbet jamunsorbet fruit vegetarian fruit puree sugar water jamun",
+      "seasonal": false,
+      "is_demo": true,
+      "demo_note": "Synthetic demo content only. Fictional example; verify before any real-world use.",
+      "variants": [
+        {
+          "variant_id": "prod-jamun-sorbet-mini",
+          "product_id": "prod-jamun-sorbet",
+          "sku": "FB-DEMO-JAMUN-SORBET-MINI",
+          "size_label": "Mini cup",
+          "quantity_ml": 100,
+          "price_inr": 100,
+          "currency": "INR",
+          "stock_qty": 11,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-jamun-sorbet-regular",
+          "product_id": "prod-jamun-sorbet",
+          "sku": "FB-DEMO-JAMUN-SORBET-REGULAR",
+          "size_label": "Regular tub",
+          "quantity_ml": 250,
+          "price_inr": 159,
+          "currency": "INR",
+          "stock_qty": 19,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-jamun-sorbet-share",
+          "product_id": "prod-jamun-sorbet",
+          "sku": "FB-DEMO-JAMUN-SORBET-SHARE",
+          "size_label": "Share tub",
+          "quantity_ml": 500,
+          "price_inr": 285,
+          "currency": "INR",
+          "stock_qty": 24,
+          "is_demo": true
+        }
+      ]
+    },
+    {
+      "product_id": "prod-orange-cream",
+      "name": "Orange Cream",
+      "category_id": "fruit",
+      "price_inr": 229,
+      "currency": "INR",
+      "description": "A comforting fruit flavour concept inspired by orange cream.",
+      "flavor_profile": "orange cream, fruit, comforting",
+      "ingredients": [
+        "fruit puree",
+        "orange",
+        "sugar",
+        "water"
+      ],
+      "allergens": [],
+      "dietary_tags": [
+        "vegetarian"
+      ],
+      "synonyms": [
+        "fruit",
+        "orange cream",
+        "orangecream"
+      ],
+      "search_text": "orange cream fruit a comforting fruit flavour concept inspired by orange cream. orange cream, fruit, comforting orange cream orangecream fruit vegetarian fruit puree sugar water orange",
+      "seasonal": false,
+      "is_demo": true,
+      "demo_note": "Synthetic demo content only. Fictional example; verify before any real-world use.",
+      "variants": [
+        {
+          "variant_id": "prod-orange-cream-mini",
+          "product_id": "prod-orange-cream",
+          "sku": "FB-DEMO-ORANGE-CREAM-MINI",
+          "size_label": "Mini cup",
+          "quantity_ml": 100,
+          "price_inr": 140,
+          "currency": "INR",
+          "stock_qty": 26,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-orange-cream-regular",
+          "product_id": "prod-orange-cream",
+          "sku": "FB-DEMO-ORANGE-CREAM-REGULAR",
+          "size_label": "Regular tub",
+          "quantity_ml": 250,
+          "price_inr": 229,
+          "currency": "INR",
+          "stock_qty": 8,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-orange-cream-share",
+          "product_id": "prod-orange-cream",
+          "sku": "FB-DEMO-ORANGE-CREAM-SHARE",
+          "size_label": "Share tub",
+          "quantity_ml": 500,
+          "price_inr": 410,
+          "currency": "INR",
+          "stock_qty": 4,
+          "is_demo": true
+        }
+      ]
+    },
+    {
+      "product_id": "prod-blueberry-pancake",
+      "name": "Blueberry Pancake",
+      "category_id": "fruit",
+      "price_inr": 189,
+      "currency": "INR",
+      "description": "A lively fruit flavour concept inspired by blueberry pancake.",
+      "flavor_profile": "blueberry pancake, fruit, fresh",
+      "ingredients": [
+        "blueberry",
+        "fruit puree",
+        "sugar",
+        "water"
+      ],
+      "allergens": [],
+      "dietary_tags": [
+        "vegetarian"
+      ],
+      "synonyms": [
+        "blueberry pancake",
+        "blueberrypancake",
+        "fruit"
+      ],
+      "search_text": "blueberry pancake fruit a lively fruit flavour concept inspired by blueberry pancake. blueberry pancake, fruit, fresh blueberry pancake blueberrypancake fruit vegetarian fruit puree sugar water blueberry",
+      "seasonal": false,
+      "is_demo": true,
+      "demo_note": "Synthetic demo content only. Fictional example; verify before any real-world use.",
+      "variants": [
+        {
+          "variant_id": "prod-blueberry-pancake-mini",
+          "product_id": "prod-blueberry-pancake",
+          "sku": "FB-DEMO-BLUEBERRY-PANCAKE-MINI",
+          "size_label": "Mini cup",
+          "quantity_ml": 100,
+          "price_inr": 115,
+          "currency": "INR",
+          "stock_qty": 29,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-blueberry-pancake-regular",
+          "product_id": "prod-blueberry-pancake",
+          "sku": "FB-DEMO-BLUEBERRY-PANCAKE-REGULAR",
+          "size_label": "Regular tub",
+          "quantity_ml": 250,
+          "price_inr": 189,
+          "currency": "INR",
+          "stock_qty": 34,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-blueberry-pancake-share",
+          "product_id": "prod-blueberry-pancake",
+          "sku": "FB-DEMO-BLUEBERRY-PANCAKE-SHARE",
+          "size_label": "Share tub",
+          "quantity_ml": 500,
+          "price_inr": 335,
+          "currency": "INR",
+          "stock_qty": 20,
+          "is_demo": true
+        }
+      ]
+    },
+    {
+      "product_id": "prod-strawberry-basil",
+      "name": "Strawberry Basil",
+      "category_id": "fruit",
+      "price_inr": 209,
+      "currency": "INR",
+      "description": "A rich fruit flavour concept inspired by strawberry basil.",
+      "flavor_profile": "strawberry basil, fruit, fresh",
+      "ingredients": [
+        "fruit puree",
+        "strawberry",
+        "sugar",
+        "water"
+      ],
+      "allergens": [],
+      "dietary_tags": [
+        "vegetarian"
+      ],
+      "synonyms": [
+        "fruit",
+        "strawberry basil",
+        "strawberrybasil"
+      ],
+      "search_text": "strawberry basil fruit a rich fruit flavour concept inspired by strawberry basil. strawberry basil, fruit, fresh strawberry basil strawberrybasil fruit vegetarian fruit puree sugar water strawberry",
+      "seasonal": false,
+      "is_demo": true,
+      "demo_note": "Synthetic demo content only. Fictional example; verify before any real-world use.",
+      "variants": [
+        {
+          "variant_id": "prod-strawberry-basil-mini",
+          "product_id": "prod-strawberry-basil",
+          "sku": "FB-DEMO-STRAWBERRY-BASIL-MINI",
+          "size_label": "Mini cup",
+          "quantity_ml": 100,
+          "price_inr": 130,
+          "currency": "INR",
+          "stock_qty": 18,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-strawberry-basil-regular",
+          "product_id": "prod-strawberry-basil",
+          "sku": "FB-DEMO-STRAWBERRY-BASIL-REGULAR",
+          "size_label": "Regular tub",
+          "quantity_ml": 250,
+          "price_inr": 209,
+          "currency": "INR",
+          "stock_qty": 12,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-strawberry-basil-share",
+          "product_id": "prod-strawberry-basil",
+          "sku": "FB-DEMO-STRAWBERRY-BASIL-SHARE",
+          "size_label": "Share tub",
+          "quantity_ml": 500,
+          "price_inr": 370,
+          "currency": "INR",
+          "stock_qty": 33,
+          "is_demo": true
+        }
+      ]
+    },
+    {
+      "product_id": "prod-dark-chocolate",
+      "name": "Dark Chocolate",
+      "category_id": "chocolate",
+      "price_inr": 239,
+      "currency": "INR",
+      "description": "A rich chocolate flavour concept inspired by dark chocolate.",
+      "flavor_profile": "dark chocolate, chocolate, bright",
+      "ingredients": [
+        "chocolate",
+        "cocoa",
+        "cream",
+        "milk",
+        "sugar"
+      ],
+      "allergens": [
+        "milk"
+      ],
+      "dietary_tags": [
+        "vegetarian"
+      ],
+      "synonyms": [
+        "chocolate",
+        "dark chocolate",
+        "darkchocolate"
+      ],
+      "search_text": "dark chocolate chocolate a rich chocolate flavour concept inspired by dark chocolate. dark chocolate, chocolate, bright dark chocolate darkchocolate chocolate vegetarian milk cream cocoa sugar chocolate",
+      "seasonal": false,
+      "is_demo": true,
+      "demo_note": "Synthetic demo content only. Fictional example; verify before any real-world use.",
+      "variants": [
+        {
+          "variant_id": "prod-dark-chocolate-mini",
+          "product_id": "prod-dark-chocolate",
+          "sku": "FB-DEMO-DARK-CHOCOLATE-MINI",
+          "size_label": "Mini cup",
+          "quantity_ml": 100,
+          "price_inr": 150,
+          "currency": "INR",
+          "stock_qty": 19,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-dark-chocolate-regular",
+          "product_id": "prod-dark-chocolate",
+          "sku": "FB-DEMO-DARK-CHOCOLATE-REGULAR",
+          "size_label": "Regular tub",
+          "quantity_ml": 250,
+          "price_inr": 239,
+          "currency": "INR",
+          "stock_qty": 27,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-dark-chocolate-share",
+          "product_id": "prod-dark-chocolate",
+          "sku": "FB-DEMO-DARK-CHOCOLATE-SHARE",
+          "size_label": "Share tub",
+          "quantity_ml": 500,
+          "price_inr": 425,
+          "currency": "INR",
+          "stock_qty": 4,
+          "is_demo": true
+        }
+      ]
+    },
+    {
+      "product_id": "prod-chocolate-fudge",
+      "name": "Chocolate Fudge",
+      "category_id": "chocolate",
+      "price_inr": 204,
+      "currency": "INR",
+      "description": "A lively chocolate flavour concept inspired by chocolate fudge.",
+      "flavor_profile": "chocolate fudge, chocolate, fresh",
+      "ingredients": [
+        "chocolate",
+        "cocoa",
+        "cream",
+        "milk",
+        "sugar"
+      ],
+      "allergens": [
+        "milk"
+      ],
+      "dietary_tags": [
+        "vegetarian"
+      ],
+      "synonyms": [
+        "chocolate",
+        "chocolate fudge",
+        "chocolatefudge"
+      ],
+      "search_text": "chocolate fudge chocolate a lively chocolate flavour concept inspired by chocolate fudge. chocolate fudge, chocolate, fresh chocolate fudge chocolatefudge chocolate vegetarian milk cream cocoa sugar chocolate",
+      "seasonal": false,
+      "is_demo": true,
+      "demo_note": "Synthetic demo content only. Fictional example; verify before any real-world use.",
+      "variants": [
+        {
+          "variant_id": "prod-chocolate-fudge-mini",
+          "product_id": "prod-chocolate-fudge",
+          "sku": "FB-DEMO-CHOCOLATE-FUDGE-MINI",
+          "size_label": "Mini cup",
+          "quantity_ml": 100,
+          "price_inr": 125,
+          "currency": "INR",
+          "stock_qty": 15,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-chocolate-fudge-regular",
+          "product_id": "prod-chocolate-fudge",
+          "sku": "FB-DEMO-CHOCOLATE-FUDGE-REGULAR",
+          "size_label": "Regular tub",
+          "quantity_ml": 250,
+          "price_inr": 204,
+          "currency": "INR",
+          "stock_qty": 7,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-chocolate-fudge-share",
+          "product_id": "prod-chocolate-fudge",
+          "sku": "FB-DEMO-CHOCOLATE-FUDGE-SHARE",
+          "size_label": "Share tub",
+          "quantity_ml": 500,
+          "price_inr": 365,
+          "currency": "INR",
+          "stock_qty": 8,
+          "is_demo": true
+        }
+      ]
+    },
+    {
+      "product_id": "prod-belgian-chocolate",
+      "name": "Belgian Chocolate",
+      "category_id": "chocolate",
+      "price_inr": 189,
+      "currency": "INR",
+      "description": "A lively chocolate flavour concept inspired by belgian chocolate.",
+      "flavor_profile": "belgian chocolate, chocolate, fresh",
+      "ingredients": [
+        "chocolate",
+        "cocoa",
+        "cream",
+        "milk",
+        "sugar"
+      ],
+      "allergens": [
+        "milk"
+      ],
+      "dietary_tags": [
+        "vegetarian"
+      ],
+      "synonyms": [
+        "belgian chocolate",
+        "belgianchocolate",
+        "chocolate"
+      ],
+      "search_text": "belgian chocolate chocolate a lively chocolate flavour concept inspired by belgian chocolate. belgian chocolate, chocolate, fresh belgian chocolate belgianchocolate chocolate vegetarian milk cream cocoa sugar chocolate",
+      "seasonal": false,
+      "is_demo": true,
+      "demo_note": "Synthetic demo content only. Fictional example; verify before any real-world use.",
+      "variants": [
+        {
+          "variant_id": "prod-belgian-chocolate-mini",
+          "product_id": "prod-belgian-chocolate",
+          "sku": "FB-DEMO-BELGIAN-CHOCOLATE-MINI",
+          "size_label": "Mini cup",
+          "quantity_ml": 100,
+          "price_inr": 115,
+          "currency": "INR",
+          "stock_qty": 4,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-belgian-chocolate-regular",
+          "product_id": "prod-belgian-chocolate",
+          "sku": "FB-DEMO-BELGIAN-CHOCOLATE-REGULAR",
+          "size_label": "Regular tub",
+          "quantity_ml": 250,
+          "price_inr": 189,
+          "currency": "INR",
+          "stock_qty": 7,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-belgian-chocolate-share",
+          "product_id": "prod-belgian-chocolate",
+          "sku": "FB-DEMO-BELGIAN-CHOCOLATE-SHARE",
+          "size_label": "Share tub",
+          "quantity_ml": 500,
+          "price_inr": 335,
+          "currency": "INR",
+          "stock_qty": 21,
+          "is_demo": true
+        }
+      ]
+    },
+    {
+      "product_id": "prod-chocolate-brownie",
+      "name": "Chocolate Brownie",
+      "category_id": "chocolate",
+      "price_inr": 209,
+      "currency": "INR",
+      "description": "A lively chocolate flavour concept inspired by chocolate brownie.",
+      "flavor_profile": "chocolate brownie, chocolate, aromatic",
+      "ingredients": [
+        "chocolate",
+        "cocoa",
+        "cream",
+        "milk",
+        "sugar"
+      ],
+      "allergens": [
+        "milk"
+      ],
+      "dietary_tags": [
+        "vegetarian"
+      ],
+      "synonyms": [
+        "chocolate",
+        "chocolate brownie",
+        "chocolatebrownie"
+      ],
+      "search_text": "chocolate brownie chocolate a lively chocolate flavour concept inspired by chocolate brownie. chocolate brownie, chocolate, aromatic chocolate brownie chocolatebrownie chocolate vegetarian milk cream cocoa sugar chocolate",
+      "seasonal": false,
+      "is_demo": true,
+      "demo_note": "Synthetic demo content only. Fictional example; verify before any real-world use.",
+      "variants": [
+        {
+          "variant_id": "prod-chocolate-brownie-mini",
+          "product_id": "prod-chocolate-brownie",
+          "sku": "FB-DEMO-CHOCOLATE-BROWNIE-MINI",
+          "size_label": "Mini cup",
+          "quantity_ml": 100,
+          "price_inr": 130,
+          "currency": "INR",
+          "stock_qty": 16,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-chocolate-brownie-regular",
+          "product_id": "prod-chocolate-brownie",
+          "sku": "FB-DEMO-CHOCOLATE-BROWNIE-REGULAR",
+          "size_label": "Regular tub",
+          "quantity_ml": 250,
+          "price_inr": 209,
+          "currency": "INR",
+          "stock_qty": 5,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-chocolate-brownie-share",
+          "product_id": "prod-chocolate-brownie",
+          "sku": "FB-DEMO-CHOCOLATE-BROWNIE-SHARE",
+          "size_label": "Share tub",
+          "quantity_ml": 500,
+          "price_inr": 370,
+          "currency": "INR",
+          "stock_qty": 22,
+          "is_demo": true
+        }
+      ]
+    },
+    {
+      "product_id": "prod-mint-chocolate-chip",
+      "name": "Mint Chocolate Chip",
+      "category_id": "chocolate",
+      "price_inr": 174,
+      "currency": "INR",
+      "description": "A crunchy chocolate flavour concept inspired by mint chocolate chip.",
+      "flavor_profile": "mint chocolate chip, chocolate, bright",
+      "ingredients": [
+        "chocolate",
+        "cocoa",
+        "cream",
+        "milk",
+        "sugar"
+      ],
+      "allergens": [
+        "milk"
+      ],
+      "dietary_tags": [
+        "vegetarian"
+      ],
+      "synonyms": [
+        "chocolate",
+        "mint chocolate chip",
+        "mintchocolatechip"
+      ],
+      "search_text": "mint chocolate chip chocolate a crunchy chocolate flavour concept inspired by mint chocolate chip. mint chocolate chip, chocolate, bright mint chocolate chip mintchocolatechip chocolate vegetarian milk cream cocoa sugar chocolate",
+      "seasonal": false,
+      "is_demo": true,
+      "demo_note": "Synthetic demo content only. Fictional example; verify before any real-world use.",
+      "variants": [
+        {
+          "variant_id": "prod-mint-chocolate-chip-mini",
+          "product_id": "prod-mint-chocolate-chip",
+          "sku": "FB-DEMO-MINT-CHOCOLATE-CHIP-MINI",
+          "size_label": "Mini cup",
+          "quantity_ml": 100,
+          "price_inr": 110,
+          "currency": "INR",
+          "stock_qty": 5,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-mint-chocolate-chip-regular",
+          "product_id": "prod-mint-chocolate-chip",
+          "sku": "FB-DEMO-MINT-CHOCOLATE-CHIP-REGULAR",
+          "size_label": "Regular tub",
+          "quantity_ml": 250,
+          "price_inr": 174,
+          "currency": "INR",
+          "stock_qty": 16,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-mint-chocolate-chip-share",
+          "product_id": "prod-mint-chocolate-chip",
+          "sku": "FB-DEMO-MINT-CHOCOLATE-CHIP-SHARE",
+          "size_label": "Share tub",
+          "quantity_ml": 500,
+          "price_inr": 310,
+          "currency": "INR",
+          "stock_qty": 22,
+          "is_demo": true
+        }
+      ]
+    },
+    {
+      "product_id": "prod-mocha-truffle",
+      "name": "Mocha Truffle",
+      "category_id": "chocolate",
+      "price_inr": 219,
+      "currency": "INR",
+      "description": "A aromatic chocolate flavour concept inspired by mocha truffle.",
+      "flavor_profile": "mocha truffle, chocolate, rich",
+      "ingredients": [
+        "chocolate",
+        "cocoa",
+        "cream",
+        "milk",
+        "sugar"
+      ],
+      "allergens": [
+        "milk"
+      ],
+      "dietary_tags": [
+        "vegetarian"
+      ],
+      "synonyms": [
+        "chocolate",
+        "mocha truffle",
+        "mochatruffle"
+      ],
+      "search_text": "mocha truffle chocolate a aromatic chocolate flavour concept inspired by mocha truffle. mocha truffle, chocolate, rich mocha truffle mochatruffle chocolate vegetarian milk cream cocoa sugar chocolate",
+      "seasonal": false,
+      "is_demo": true,
+      "demo_note": "Synthetic demo content only. Fictional example; verify before any real-world use.",
+      "variants": [
+        {
+          "variant_id": "prod-mocha-truffle-mini",
+          "product_id": "prod-mocha-truffle",
+          "sku": "FB-DEMO-MOCHA-TRUFFLE-MINI",
+          "size_label": "Mini cup",
+          "quantity_ml": 100,
+          "price_inr": 135,
+          "currency": "INR",
+          "stock_qty": 5,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-mocha-truffle-regular",
+          "product_id": "prod-mocha-truffle",
+          "sku": "FB-DEMO-MOCHA-TRUFFLE-REGULAR",
+          "size_label": "Regular tub",
+          "quantity_ml": 250,
+          "price_inr": 219,
+          "currency": "INR",
+          "stock_qty": 19,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-mocha-truffle-share",
+          "product_id": "prod-mocha-truffle",
+          "sku": "FB-DEMO-MOCHA-TRUFFLE-SHARE",
+          "size_label": "Share tub",
+          "quantity_ml": 500,
+          "price_inr": 390,
+          "currency": "INR",
+          "stock_qty": 26,
+          "is_demo": true
+        }
+      ]
+    },
+    {
+      "product_id": "prod-rocky-road",
+      "name": "Rocky Road",
+      "category_id": "chocolate",
+      "price_inr": 154,
+      "currency": "INR",
+      "description": "A fresh chocolate flavour concept inspired by rocky road.",
+      "flavor_profile": "rocky road, chocolate, fresh",
+      "ingredients": [
+        "chocolate",
+        "cocoa",
+        "cream",
+        "milk",
+        "sugar"
+      ],
+      "allergens": [
+        "milk"
+      ],
+      "dietary_tags": [
+        "vegetarian"
+      ],
+      "synonyms": [
+        "chocolate",
+        "rocky road",
+        "rockyroad"
+      ],
+      "search_text": "rocky road chocolate a fresh chocolate flavour concept inspired by rocky road. rocky road, chocolate, fresh rocky road rockyroad chocolate vegetarian milk cream cocoa sugar chocolate",
+      "seasonal": false,
+      "is_demo": true,
+      "demo_note": "Synthetic demo content only. Fictional example; verify before any real-world use.",
+      "variants": [
+        {
+          "variant_id": "prod-rocky-road-mini",
+          "product_id": "prod-rocky-road",
+          "sku": "FB-DEMO-ROCKY-ROAD-MINI",
+          "size_label": "Mini cup",
+          "quantity_ml": 100,
+          "price_inr": 95,
+          "currency": "INR",
+          "stock_qty": 33,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-rocky-road-regular",
+          "product_id": "prod-rocky-road",
+          "sku": "FB-DEMO-ROCKY-ROAD-REGULAR",
+          "size_label": "Regular tub",
+          "quantity_ml": 250,
+          "price_inr": 154,
+          "currency": "INR",
+          "stock_qty": 36,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-rocky-road-share",
+          "product_id": "prod-rocky-road",
+          "sku": "FB-DEMO-ROCKY-ROAD-SHARE",
+          "size_label": "Share tub",
+          "quantity_ml": 500,
+          "price_inr": 275,
+          "currency": "INR",
+          "stock_qty": 22,
+          "is_demo": true
+        }
+      ]
+    },
+    {
+      "product_id": "prod-chocolate-orange",
+      "name": "Chocolate Orange",
+      "category_id": "chocolate",
+      "price_inr": 209,
+      "currency": "INR",
+      "description": "A toasty chocolate flavour concept inspired by chocolate orange.",
+      "flavor_profile": "chocolate orange, chocolate, toasty",
+      "ingredients": [
+        "chocolate",
+        "cocoa",
+        "cream",
+        "milk",
+        "sugar"
+      ],
+      "allergens": [
+        "milk"
+      ],
+      "dietary_tags": [
+        "vegetarian"
+      ],
+      "synonyms": [
+        "chocolate",
+        "chocolate orange",
+        "chocolateorange"
+      ],
+      "search_text": "chocolate orange chocolate a toasty chocolate flavour concept inspired by chocolate orange. chocolate orange, chocolate, toasty chocolate orange chocolateorange chocolate vegetarian milk cream cocoa sugar chocolate",
+      "seasonal": false,
+      "is_demo": true,
+      "demo_note": "Synthetic demo content only. Fictional example; verify before any real-world use.",
+      "variants": [
+        {
+          "variant_id": "prod-chocolate-orange-mini",
+          "product_id": "prod-chocolate-orange",
+          "sku": "FB-DEMO-CHOCOLATE-ORANGE-MINI",
+          "size_label": "Mini cup",
+          "quantity_ml": 100,
+          "price_inr": 130,
+          "currency": "INR",
+          "stock_qty": 4,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-chocolate-orange-regular",
+          "product_id": "prod-chocolate-orange",
+          "sku": "FB-DEMO-CHOCOLATE-ORANGE-REGULAR",
+          "size_label": "Regular tub",
+          "quantity_ml": 250,
+          "price_inr": 209,
+          "currency": "INR",
+          "stock_qty": 11,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-chocolate-orange-share",
+          "product_id": "prod-chocolate-orange",
+          "sku": "FB-DEMO-CHOCOLATE-ORANGE-SHARE",
+          "size_label": "Share tub",
+          "quantity_ml": 500,
+          "price_inr": 370,
+          "currency": "INR",
+          "stock_qty": 12,
+          "is_demo": true
+        }
+      ]
+    },
+    {
+      "product_id": "prod-choco-hazelnut",
+      "name": "Choco Hazelnut",
+      "category_id": "chocolate",
+      "price_inr": 189,
+      "currency": "INR",
+      "description": "A crunchy chocolate flavour concept inspired by choco hazelnut.",
+      "flavor_profile": "choco hazelnut, chocolate, aromatic",
+      "ingredients": [
+        "chocolate",
+        "cocoa",
+        "cream",
+        "milk",
+        "sugar"
+      ],
+      "allergens": [
+        "milk"
+      ],
+      "dietary_tags": [
+        "vegetarian"
+      ],
+      "synonyms": [
+        "choco hazelnut",
+        "chocohazelnut",
+        "chocolate"
+      ],
+      "search_text": "choco hazelnut chocolate a crunchy chocolate flavour concept inspired by choco hazelnut. choco hazelnut, chocolate, aromatic choco hazelnut chocohazelnut chocolate vegetarian milk cream cocoa sugar chocolate",
+      "seasonal": false,
+      "is_demo": true,
+      "demo_note": "Synthetic demo content only. Fictional example; verify before any real-world use.",
+      "variants": [
+        {
+          "variant_id": "prod-choco-hazelnut-mini",
+          "product_id": "prod-choco-hazelnut",
+          "sku": "FB-DEMO-CHOCO-HAZELNUT-MINI",
+          "size_label": "Mini cup",
+          "quantity_ml": 100,
+          "price_inr": 115,
+          "currency": "INR",
+          "stock_qty": 33,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-choco-hazelnut-regular",
+          "product_id": "prod-choco-hazelnut",
+          "sku": "FB-DEMO-CHOCO-HAZELNUT-REGULAR",
+          "size_label": "Regular tub",
+          "quantity_ml": 250,
+          "price_inr": 189,
+          "currency": "INR",
+          "stock_qty": 26,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-choco-hazelnut-share",
+          "product_id": "prod-choco-hazelnut",
+          "sku": "FB-DEMO-CHOCO-HAZELNUT-SHARE",
+          "size_label": "Share tub",
+          "quantity_ml": 500,
+          "price_inr": 335,
+          "currency": "INR",
+          "stock_qty": 34,
+          "is_demo": true
+        }
+      ]
+    },
+    {
+      "product_id": "prod-double-chocolate",
+      "name": "Double Chocolate",
+      "category_id": "chocolate",
+      "price_inr": 219,
+      "currency": "INR",
+      "description": "A lively chocolate flavour concept inspired by double chocolate.",
+      "flavor_profile": "double chocolate, chocolate, lively",
+      "ingredients": [
+        "chocolate",
+        "cocoa",
+        "cream",
+        "milk",
+        "sugar"
+      ],
+      "allergens": [
+        "milk"
+      ],
+      "dietary_tags": [
+        "vegetarian"
+      ],
+      "synonyms": [
+        "chocolate",
+        "double chocolate",
+        "doublechocolate"
+      ],
+      "search_text": "double chocolate chocolate a lively chocolate flavour concept inspired by double chocolate. double chocolate, chocolate, lively double chocolate doublechocolate chocolate vegetarian milk cream cocoa sugar chocolate",
+      "seasonal": false,
+      "is_demo": true,
+      "demo_note": "Synthetic demo content only. Fictional example; verify before any real-world use.",
+      "variants": [
+        {
+          "variant_id": "prod-double-chocolate-mini",
+          "product_id": "prod-double-chocolate",
+          "sku": "FB-DEMO-DOUBLE-CHOCOLATE-MINI",
+          "size_label": "Mini cup",
+          "quantity_ml": 100,
+          "price_inr": 135,
+          "currency": "INR",
+          "stock_qty": 9,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-double-chocolate-regular",
+          "product_id": "prod-double-chocolate",
+          "sku": "FB-DEMO-DOUBLE-CHOCOLATE-REGULAR",
+          "size_label": "Regular tub",
+          "quantity_ml": 250,
+          "price_inr": 219,
+          "currency": "INR",
+          "stock_qty": 11,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-double-chocolate-share",
+          "product_id": "prod-double-chocolate",
+          "sku": "FB-DEMO-DOUBLE-CHOCOLATE-SHARE",
+          "size_label": "Share tub",
+          "quantity_ml": 500,
+          "price_inr": 390,
+          "currency": "INR",
+          "stock_qty": 8,
+          "is_demo": true
+        }
+      ]
+    },
+    {
+      "product_id": "prod-roasted-almond",
+      "name": "Roasted Almond",
+      "category_id": "nut",
+      "price_inr": 189,
+      "currency": "INR",
+      "description": "A lively nut flavour concept inspired by roasted almond.",
+      "flavor_profile": "roasted almond, nut, fresh",
+      "ingredients": [
+        "cream",
+        "milk",
+        "roasted",
+        "sugar",
+        "tree nuts"
+      ],
+      "allergens": [
+        "milk",
+        "tree nuts"
+      ],
+      "dietary_tags": [
+        "contains-nuts",
+        "vegetarian"
+      ],
+      "synonyms": [
+        "nut",
+        "roasted almond",
+        "roastedalmond"
+      ],
+      "search_text": "roasted almond nut a lively nut flavour concept inspired by roasted almond. roasted almond, nut, fresh roasted almond roastedalmond nut vegetarian contains-nuts milk cream sugar tree nuts roasted",
+      "seasonal": false,
+      "is_demo": true,
+      "demo_note": "Synthetic demo content only. Fictional example; verify before any real-world use.",
+      "variants": [
+        {
+          "variant_id": "prod-roasted-almond-mini",
+          "product_id": "prod-roasted-almond",
+          "sku": "FB-DEMO-ROASTED-ALMOND-MINI",
+          "size_label": "Mini cup",
+          "quantity_ml": 100,
+          "price_inr": 115,
+          "currency": "INR",
+          "stock_qty": 34,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-roasted-almond-regular",
+          "product_id": "prod-roasted-almond",
+          "sku": "FB-DEMO-ROASTED-ALMOND-REGULAR",
+          "size_label": "Regular tub",
+          "quantity_ml": 250,
+          "price_inr": 189,
+          "currency": "INR",
+          "stock_qty": 28,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-roasted-almond-share",
+          "product_id": "prod-roasted-almond",
+          "sku": "FB-DEMO-ROASTED-ALMOND-SHARE",
+          "size_label": "Share tub",
+          "quantity_ml": 500,
+          "price_inr": 335,
+          "currency": "INR",
+          "stock_qty": 13,
+          "is_demo": true
+        }
+      ]
+    },
+    {
+      "product_id": "prod-pecan-praline",
+      "name": "Pecan Praline",
+      "category_id": "nut",
+      "price_inr": 189,
+      "currency": "INR",
+      "description": "A comforting nut flavour concept inspired by pecan praline.",
+      "flavor_profile": "pecan praline, nut, lively",
+      "ingredients": [
+        "cream",
+        "milk",
+        "pecan",
+        "sugar",
+        "tree nuts"
+      ],
+      "allergens": [
+        "milk",
+        "tree nuts"
+      ],
+      "dietary_tags": [
+        "contains-nuts",
+        "vegetarian"
+      ],
+      "synonyms": [
+        "nut",
+        "pecan praline",
+        "pecanpraline"
+      ],
+      "search_text": "pecan praline nut a comforting nut flavour concept inspired by pecan praline. pecan praline, nut, lively pecan praline pecanpraline nut vegetarian contains-nuts milk cream sugar tree nuts pecan",
+      "seasonal": false,
+      "is_demo": true,
+      "demo_note": "Synthetic demo content only. Fictional example; verify before any real-world use.",
+      "variants": [
+        {
+          "variant_id": "prod-pecan-praline-mini",
+          "product_id": "prod-pecan-praline",
+          "sku": "FB-DEMO-PECAN-PRALINE-MINI",
+          "size_label": "Mini cup",
+          "quantity_ml": 100,
+          "price_inr": 115,
+          "currency": "INR",
+          "stock_qty": 19,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-pecan-praline-regular",
+          "product_id": "prod-pecan-praline",
+          "sku": "FB-DEMO-PECAN-PRALINE-REGULAR",
+          "size_label": "Regular tub",
+          "quantity_ml": 250,
+          "price_inr": 189,
+          "currency": "INR",
+          "stock_qty": 16,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-pecan-praline-share",
+          "product_id": "prod-pecan-praline",
+          "sku": "FB-DEMO-PECAN-PRALINE-SHARE",
+          "size_label": "Share tub",
+          "quantity_ml": 500,
+          "price_inr": 335,
+          "currency": "INR",
+          "stock_qty": 33,
+          "is_demo": true
+        }
+      ]
+    },
+    {
+      "product_id": "prod-cashew-cream",
+      "name": "Cashew Cream",
+      "category_id": "nut",
+      "price_inr": 209,
+      "currency": "INR",
+      "description": "A aromatic nut flavour concept inspired by cashew cream.",
+      "flavor_profile": "cashew cream, nut, bright",
+      "ingredients": [
+        "cashew",
+        "cream",
+        "milk",
+        "sugar",
+        "tree nuts"
+      ],
+      "allergens": [
+        "milk",
+        "tree nuts"
+      ],
+      "dietary_tags": [
+        "contains-nuts",
+        "vegetarian"
+      ],
+      "synonyms": [
+        "cashew cream",
+        "cashewcream",
+        "nut"
+      ],
+      "search_text": "cashew cream nut a aromatic nut flavour concept inspired by cashew cream. cashew cream, nut, bright cashew cream cashewcream nut vegetarian contains-nuts milk cream sugar tree nuts cashew",
+      "seasonal": false,
+      "is_demo": true,
+      "demo_note": "Synthetic demo content only. Fictional example; verify before any real-world use.",
+      "variants": [
+        {
+          "variant_id": "prod-cashew-cream-mini",
+          "product_id": "prod-cashew-cream",
+          "sku": "FB-DEMO-CASHEW-CREAM-MINI",
+          "size_label": "Mini cup",
+          "quantity_ml": 100,
+          "price_inr": 130,
+          "currency": "INR",
+          "stock_qty": 7,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-cashew-cream-regular",
+          "product_id": "prod-cashew-cream",
+          "sku": "FB-DEMO-CASHEW-CREAM-REGULAR",
+          "size_label": "Regular tub",
+          "quantity_ml": 250,
+          "price_inr": 209,
+          "currency": "INR",
+          "stock_qty": 28,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-cashew-cream-share",
+          "product_id": "prod-cashew-cream",
+          "sku": "FB-DEMO-CASHEW-CREAM-SHARE",
+          "size_label": "Share tub",
+          "quantity_ml": 500,
+          "price_inr": 370,
+          "currency": "INR",
+          "stock_qty": 35,
+          "is_demo": true
+        }
+      ]
+    },
+    {
+      "product_id": "prod-walnut-maple",
+      "name": "Walnut Maple",
+      "category_id": "nut",
+      "price_inr": 199,
+      "currency": "INR",
+      "description": "A comforting nut flavour concept inspired by walnut maple.",
+      "flavor_profile": "walnut maple, nut, fresh",
+      "ingredients": [
+        "cream",
+        "milk",
+        "sugar",
+        "tree nuts",
+        "walnut"
+      ],
+      "allergens": [
+        "milk",
+        "tree nuts"
+      ],
+      "dietary_tags": [
+        "contains-nuts",
+        "vegetarian"
+      ],
+      "synonyms": [
+        "nut",
+        "walnut maple",
+        "walnutmaple"
+      ],
+      "search_text": "walnut maple nut a comforting nut flavour concept inspired by walnut maple. walnut maple, nut, fresh walnut maple walnutmaple nut vegetarian contains-nuts milk cream sugar tree nuts walnut",
+      "seasonal": false,
+      "is_demo": true,
+      "demo_note": "Synthetic demo content only. Fictional example; verify before any real-world use.",
+      "variants": [
+        {
+          "variant_id": "prod-walnut-maple-mini",
+          "product_id": "prod-walnut-maple",
+          "sku": "FB-DEMO-WALNUT-MAPLE-MINI",
+          "size_label": "Mini cup",
+          "quantity_ml": 100,
+          "price_inr": 125,
+          "currency": "INR",
+          "stock_qty": 15,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-walnut-maple-regular",
+          "product_id": "prod-walnut-maple",
+          "sku": "FB-DEMO-WALNUT-MAPLE-REGULAR",
+          "size_label": "Regular tub",
+          "quantity_ml": 250,
+          "price_inr": 199,
+          "currency": "INR",
+          "stock_qty": 16,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-walnut-maple-share",
+          "product_id": "prod-walnut-maple",
+          "sku": "FB-DEMO-WALNUT-MAPLE-SHARE",
+          "size_label": "Share tub",
+          "quantity_ml": 500,
+          "price_inr": 355,
+          "currency": "INR",
+          "stock_qty": 25,
+          "is_demo": true
+        }
+      ]
+    },
+    {
+      "product_id": "prod-almond-biscotti",
+      "name": "Almond Biscotti",
+      "category_id": "nut",
+      "price_inr": 214,
+      "currency": "INR",
+      "description": "A toasty nut flavour concept inspired by almond biscotti.",
+      "flavor_profile": "almond biscotti, nut, silky",
+      "ingredients": [
+        "almond",
+        "cream",
+        "milk",
+        "sugar",
+        "tree nuts"
+      ],
+      "allergens": [
+        "milk",
+        "tree nuts"
+      ],
+      "dietary_tags": [
+        "contains-nuts",
+        "vegetarian"
+      ],
+      "synonyms": [
+        "almond biscotti",
+        "almondbiscotti",
+        "nut"
+      ],
+      "search_text": "almond biscotti nut a toasty nut flavour concept inspired by almond biscotti. almond biscotti, nut, silky almond biscotti almondbiscotti nut vegetarian contains-nuts milk cream sugar tree nuts almond",
+      "seasonal": false,
+      "is_demo": true,
+      "demo_note": "Synthetic demo content only. Fictional example; verify before any real-world use.",
+      "variants": [
+        {
+          "variant_id": "prod-almond-biscotti-mini",
+          "product_id": "prod-almond-biscotti",
+          "sku": "FB-DEMO-ALMOND-BISCOTTI-MINI",
+          "size_label": "Mini cup",
+          "quantity_ml": 100,
+          "price_inr": 135,
+          "currency": "INR",
+          "stock_qty": 14,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-almond-biscotti-regular",
+          "product_id": "prod-almond-biscotti",
+          "sku": "FB-DEMO-ALMOND-BISCOTTI-REGULAR",
+          "size_label": "Regular tub",
+          "quantity_ml": 250,
+          "price_inr": 214,
+          "currency": "INR",
+          "stock_qty": 11,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-almond-biscotti-share",
+          "product_id": "prod-almond-biscotti",
+          "sku": "FB-DEMO-ALMOND-BISCOTTI-SHARE",
+          "size_label": "Share tub",
+          "quantity_ml": 500,
+          "price_inr": 380,
+          "currency": "INR",
+          "stock_qty": 35,
+          "is_demo": true
+        }
+      ]
+    },
+    {
+      "product_id": "prod-hazelnut-crunch",
+      "name": "Hazelnut Crunch",
+      "category_id": "nut",
+      "price_inr": 174,
+      "currency": "INR",
+      "description": "A rich nut flavour concept inspired by hazelnut crunch.",
+      "flavor_profile": "hazelnut crunch, nut, rich",
+      "ingredients": [
+        "cream",
+        "hazelnut",
+        "milk",
+        "sugar",
+        "tree nuts"
+      ],
+      "allergens": [
+        "milk",
+        "tree nuts"
+      ],
+      "dietary_tags": [
+        "contains-nuts",
+        "vegetarian"
+      ],
+      "synonyms": [
+        "hazelnut crunch",
+        "hazelnutcrunch",
+        "nut"
+      ],
+      "search_text": "hazelnut crunch nut a rich nut flavour concept inspired by hazelnut crunch. hazelnut crunch, nut, rich hazelnut crunch hazelnutcrunch nut vegetarian contains-nuts milk cream sugar tree nuts hazelnut",
+      "seasonal": false,
+      "is_demo": true,
+      "demo_note": "Synthetic demo content only. Fictional example; verify before any real-world use.",
+      "variants": [
+        {
+          "variant_id": "prod-hazelnut-crunch-mini",
+          "product_id": "prod-hazelnut-crunch",
+          "sku": "FB-DEMO-HAZELNUT-CRUNCH-MINI",
+          "size_label": "Mini cup",
+          "quantity_ml": 100,
+          "price_inr": 110,
+          "currency": "INR",
+          "stock_qty": 28,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-hazelnut-crunch-regular",
+          "product_id": "prod-hazelnut-crunch",
+          "sku": "FB-DEMO-HAZELNUT-CRUNCH-REGULAR",
+          "size_label": "Regular tub",
+          "quantity_ml": 250,
+          "price_inr": 174,
+          "currency": "INR",
+          "stock_qty": 14,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-hazelnut-crunch-share",
+          "product_id": "prod-hazelnut-crunch",
+          "sku": "FB-DEMO-HAZELNUT-CRUNCH-SHARE",
+          "size_label": "Share tub",
+          "quantity_ml": 500,
+          "price_inr": 310,
+          "currency": "INR",
+          "stock_qty": 32,
+          "is_demo": true
+        }
+      ]
+    },
+    {
+      "product_id": "prod-macadamia-vanilla",
+      "name": "Macadamia Vanilla",
+      "category_id": "nut",
+      "price_inr": 234,
+      "currency": "INR",
+      "description": "A smooth nut flavour concept inspired by macadamia vanilla.",
+      "flavor_profile": "macadamia vanilla, nut, toasty",
+      "ingredients": [
+        "cream",
+        "macadamia",
+        "milk",
+        "sugar",
+        "tree nuts"
+      ],
+      "allergens": [
+        "milk",
+        "tree nuts"
+      ],
+      "dietary_tags": [
+        "contains-nuts",
+        "vegetarian"
+      ],
+      "synonyms": [
+        "macadamia vanilla",
+        "macadamiavanilla",
+        "nut"
+      ],
+      "search_text": "macadamia vanilla nut a smooth nut flavour concept inspired by macadamia vanilla. macadamia vanilla, nut, toasty macadamia vanilla macadamiavanilla nut vegetarian contains-nuts milk cream sugar tree nuts macadamia",
+      "seasonal": false,
+      "is_demo": true,
+      "demo_note": "Synthetic demo content only. Fictional example; verify before any real-world use.",
+      "variants": [
+        {
+          "variant_id": "prod-macadamia-vanilla-mini",
+          "product_id": "prod-macadamia-vanilla",
+          "sku": "FB-DEMO-MACADAMIA-VANILLA-MINI",
+          "size_label": "Mini cup",
+          "quantity_ml": 100,
+          "price_inr": 145,
+          "currency": "INR",
+          "stock_qty": 38,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-macadamia-vanilla-regular",
+          "product_id": "prod-macadamia-vanilla",
+          "sku": "FB-DEMO-MACADAMIA-VANILLA-REGULAR",
+          "size_label": "Regular tub",
+          "quantity_ml": 250,
+          "price_inr": 234,
+          "currency": "INR",
+          "stock_qty": 29,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-macadamia-vanilla-share",
+          "product_id": "prod-macadamia-vanilla",
+          "sku": "FB-DEMO-MACADAMIA-VANILLA-SHARE",
+          "size_label": "Share tub",
+          "quantity_ml": 500,
+          "price_inr": 415,
+          "currency": "INR",
+          "stock_qty": 5,
+          "is_demo": true
+        }
+      ]
+    },
+    {
+      "product_id": "prod-peanut-butter-swirl",
+      "name": "Peanut Butter Swirl",
+      "category_id": "nut",
+      "price_inr": 184,
+      "currency": "INR",
+      "description": "A rich nut flavour concept inspired by peanut butter swirl.",
+      "flavor_profile": "peanut butter swirl, nut, silky",
+      "ingredients": [
+        "cream",
+        "milk",
+        "peanut",
+        "sugar",
+        "tree nuts"
+      ],
+      "allergens": [
+        "milk",
+        "tree nuts"
+      ],
+      "dietary_tags": [
+        "contains-nuts",
+        "vegetarian"
+      ],
+      "synonyms": [
+        "nut",
+        "peanut butter swirl",
+        "peanutbutterswirl"
+      ],
+      "search_text": "peanut butter swirl nut a rich nut flavour concept inspired by peanut butter swirl. peanut butter swirl, nut, silky peanut butter swirl peanutbutterswirl nut vegetarian contains-nuts milk cream sugar tree nuts peanut",
+      "seasonal": false,
+      "is_demo": true,
+      "demo_note": "Synthetic demo content only. Fictional example; verify before any real-world use.",
+      "variants": [
+        {
+          "variant_id": "prod-peanut-butter-swirl-mini",
+          "product_id": "prod-peanut-butter-swirl",
+          "sku": "FB-DEMO-PEANUT-BUTTER-SWIRL-MINI",
+          "size_label": "Mini cup",
+          "quantity_ml": 100,
+          "price_inr": 115,
+          "currency": "INR",
+          "stock_qty": 27,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-peanut-butter-swirl-regular",
+          "product_id": "prod-peanut-butter-swirl",
+          "sku": "FB-DEMO-PEANUT-BUTTER-SWIRL-REGULAR",
+          "size_label": "Regular tub",
+          "quantity_ml": 250,
+          "price_inr": 184,
+          "currency": "INR",
+          "stock_qty": 32,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-peanut-butter-swirl-share",
+          "product_id": "prod-peanut-butter-swirl",
+          "sku": "FB-DEMO-PEANUT-BUTTER-SWIRL-SHARE",
+          "size_label": "Share tub",
+          "quantity_ml": 500,
+          "price_inr": 330,
+          "currency": "INR",
+          "stock_qty": 20,
+          "is_demo": true
+        }
+      ]
+    },
+    {
+      "product_id": "prod-pumpkin-spice",
+      "name": "Pumpkin Spice",
+      "category_id": "seasonal",
+      "price_inr": 229,
+      "currency": "INR",
+      "description": "A rich seasonal flavour concept inspired by pumpkin spice.",
+      "flavor_profile": "pumpkin spice, seasonal, crunchy",
+      "ingredients": [
+        "cream",
+        "milk",
+        "pumpkin",
+        "seasonal spice blend",
+        "sugar"
+      ],
+      "allergens": [
+        "milk"
+      ],
+      "dietary_tags": [
+        "vegetarian"
+      ],
+      "synonyms": [
+        "pumpkin spice",
+        "pumpkinspice",
+        "seasonal"
+      ],
+      "search_text": "pumpkin spice seasonal a rich seasonal flavour concept inspired by pumpkin spice. pumpkin spice, seasonal, crunchy pumpkin spice pumpkinspice seasonal vegetarian milk cream sugar seasonal spice blend pumpkin",
+      "seasonal": true,
+      "is_demo": true,
+      "demo_note": "Synthetic demo content only. Fictional example; verify before any real-world use.",
+      "variants": [
+        {
+          "variant_id": "prod-pumpkin-spice-mini",
+          "product_id": "prod-pumpkin-spice",
+          "sku": "FB-DEMO-PUMPKIN-SPICE-MINI",
+          "size_label": "Mini cup",
+          "quantity_ml": 100,
+          "price_inr": 140,
+          "currency": "INR",
+          "stock_qty": 34,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-pumpkin-spice-regular",
+          "product_id": "prod-pumpkin-spice",
+          "sku": "FB-DEMO-PUMPKIN-SPICE-REGULAR",
+          "size_label": "Regular tub",
+          "quantity_ml": 250,
+          "price_inr": 229,
+          "currency": "INR",
+          "stock_qty": 8,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-pumpkin-spice-share",
+          "product_id": "prod-pumpkin-spice",
+          "sku": "FB-DEMO-PUMPKIN-SPICE-SHARE",
+          "size_label": "Share tub",
+          "quantity_ml": 500,
+          "price_inr": 410,
+          "currency": "INR",
+          "stock_qty": 7,
+          "is_demo": true
+        }
+      ]
+    },
+    {
+      "product_id": "prod-gingerbread",
+      "name": "Gingerbread",
+      "category_id": "seasonal",
+      "price_inr": 184,
+      "currency": "INR",
+      "description": "A rich seasonal flavour concept inspired by gingerbread.",
+      "flavor_profile": "gingerbread, seasonal, rich",
+      "ingredients": [
+        "cream",
+        "gingerbread",
+        "milk",
+        "seasonal spice blend",
+        "sugar"
+      ],
+      "allergens": [
+        "milk"
+      ],
+      "dietary_tags": [
+        "vegetarian"
+      ],
+      "synonyms": [
+        "gingerbread",
+        "seasonal"
+      ],
+      "search_text": "gingerbread seasonal a rich seasonal flavour concept inspired by gingerbread. gingerbread, seasonal, rich gingerbread gingerbread seasonal vegetarian milk cream sugar seasonal spice blend gingerbread",
+      "seasonal": true,
+      "is_demo": true,
+      "demo_note": "Synthetic demo content only. Fictional example; verify before any real-world use.",
+      "variants": [
+        {
+          "variant_id": "prod-gingerbread-mini",
+          "product_id": "prod-gingerbread",
+          "sku": "FB-DEMO-GINGERBREAD-MINI",
+          "size_label": "Mini cup",
+          "quantity_ml": 100,
+          "price_inr": 115,
+          "currency": "INR",
+          "stock_qty": 10,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-gingerbread-regular",
+          "product_id": "prod-gingerbread",
+          "sku": "FB-DEMO-GINGERBREAD-REGULAR",
+          "size_label": "Regular tub",
+          "quantity_ml": 250,
+          "price_inr": 184,
+          "currency": "INR",
+          "stock_qty": 7,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-gingerbread-share",
+          "product_id": "prod-gingerbread",
+          "sku": "FB-DEMO-GINGERBREAD-SHARE",
+          "size_label": "Share tub",
+          "quantity_ml": 500,
+          "price_inr": 330,
+          "currency": "INR",
+          "stock_qty": 14,
+          "is_demo": true
+        }
+      ]
+    },
+    {
+      "product_id": "prod-rose-saffron",
+      "name": "Rose Saffron",
+      "category_id": "seasonal",
+      "price_inr": 174,
+      "currency": "INR",
+      "description": "A aromatic seasonal flavour concept inspired by rose saffron.",
+      "flavor_profile": "rose saffron, seasonal, crunchy",
+      "ingredients": [
+        "cream",
+        "milk",
+        "rose",
+        "seasonal spice blend",
+        "sugar"
+      ],
+      "allergens": [
+        "milk"
+      ],
+      "dietary_tags": [
+        "vegetarian"
+      ],
+      "synonyms": [
+        "rose saffron",
+        "rosesaffron",
+        "seasonal"
+      ],
+      "search_text": "rose saffron seasonal a aromatic seasonal flavour concept inspired by rose saffron. rose saffron, seasonal, crunchy rose saffron rosesaffron seasonal vegetarian milk cream sugar seasonal spice blend rose",
+      "seasonal": true,
+      "is_demo": true,
+      "demo_note": "Synthetic demo content only. Fictional example; verify before any real-world use.",
+      "variants": [
+        {
+          "variant_id": "prod-rose-saffron-mini",
+          "product_id": "prod-rose-saffron",
+          "sku": "FB-DEMO-ROSE-SAFFRON-MINI",
+          "size_label": "Mini cup",
+          "quantity_ml": 100,
+          "price_inr": 110,
+          "currency": "INR",
+          "stock_qty": 19,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-rose-saffron-regular",
+          "product_id": "prod-rose-saffron",
+          "sku": "FB-DEMO-ROSE-SAFFRON-REGULAR",
+          "size_label": "Regular tub",
+          "quantity_ml": 250,
+          "price_inr": 174,
+          "currency": "INR",
+          "stock_qty": 37,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-rose-saffron-share",
+          "product_id": "prod-rose-saffron",
+          "sku": "FB-DEMO-ROSE-SAFFRON-SHARE",
+          "size_label": "Share tub",
+          "quantity_ml": 500,
+          "price_inr": 310,
+          "currency": "INR",
+          "stock_qty": 6,
+          "is_demo": true
+        }
+      ]
+    },
+    {
+      "product_id": "prod-tender-coconut",
+      "name": "Tender Coconut",
+      "category_id": "seasonal",
+      "price_inr": 199,
+      "currency": "INR",
+      "description": "A fresh seasonal flavour concept inspired by tender coconut.",
+      "flavor_profile": "tender coconut, seasonal, silky",
+      "ingredients": [
+        "cream",
+        "milk",
+        "seasonal spice blend",
+        "sugar",
+        "tender"
+      ],
+      "allergens": [
+        "milk"
+      ],
+      "dietary_tags": [
+        "vegetarian"
+      ],
+      "synonyms": [
+        "seasonal",
+        "tender coconut",
+        "tendercoconut"
+      ],
+      "search_text": "tender coconut seasonal a fresh seasonal flavour concept inspired by tender coconut. tender coconut, seasonal, silky tender coconut tendercoconut seasonal vegetarian milk cream sugar seasonal spice blend tender",
+      "seasonal": true,
+      "is_demo": true,
+      "demo_note": "Synthetic demo content only. Fictional example; verify before any real-world use.",
+      "variants": [
+        {
+          "variant_id": "prod-tender-coconut-mini",
+          "product_id": "prod-tender-coconut",
+          "sku": "FB-DEMO-TENDER-COCONUT-MINI",
+          "size_label": "Mini cup",
+          "quantity_ml": 100,
+          "price_inr": 125,
+          "currency": "INR",
+          "stock_qty": 15,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-tender-coconut-regular",
+          "product_id": "prod-tender-coconut",
+          "sku": "FB-DEMO-TENDER-COCONUT-REGULAR",
+          "size_label": "Regular tub",
+          "quantity_ml": 250,
+          "price_inr": 199,
+          "currency": "INR",
+          "stock_qty": 5,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-tender-coconut-share",
+          "product_id": "prod-tender-coconut",
+          "sku": "FB-DEMO-TENDER-COCONUT-SHARE",
+          "size_label": "Share tub",
+          "quantity_ml": 500,
+          "price_inr": 355,
+          "currency": "INR",
+          "stock_qty": 31,
+          "is_demo": true
+        }
+      ]
+    },
+    {
+      "product_id": "prod-fig-honey",
+      "name": "Fig Honey",
+      "category_id": "seasonal",
+      "price_inr": 234,
+      "currency": "INR",
+      "description": "A silky seasonal flavour concept inspired by fig honey.",
+      "flavor_profile": "fig honey, seasonal, fresh",
+      "ingredients": [
+        "cream",
+        "fig",
+        "milk",
+        "seasonal spice blend",
+        "sugar"
+      ],
+      "allergens": [
+        "milk"
+      ],
+      "dietary_tags": [
+        "vegetarian"
+      ],
+      "synonyms": [
+        "fig honey",
+        "fighoney",
+        "seasonal"
+      ],
+      "search_text": "fig honey seasonal a silky seasonal flavour concept inspired by fig honey. fig honey, seasonal, fresh fig honey fighoney seasonal vegetarian milk cream sugar seasonal spice blend fig",
+      "seasonal": true,
+      "is_demo": true,
+      "demo_note": "Synthetic demo content only. Fictional example; verify before any real-world use.",
+      "variants": [
+        {
+          "variant_id": "prod-fig-honey-mini",
+          "product_id": "prod-fig-honey",
+          "sku": "FB-DEMO-FIG-HONEY-MINI",
+          "size_label": "Mini cup",
+          "quantity_ml": 100,
+          "price_inr": 145,
+          "currency": "INR",
+          "stock_qty": 37,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-fig-honey-regular",
+          "product_id": "prod-fig-honey",
+          "sku": "FB-DEMO-FIG-HONEY-REGULAR",
+          "size_label": "Regular tub",
+          "quantity_ml": 250,
+          "price_inr": 234,
+          "currency": "INR",
+          "stock_qty": 33,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-fig-honey-share",
+          "product_id": "prod-fig-honey",
+          "sku": "FB-DEMO-FIG-HONEY-SHARE",
+          "size_label": "Share tub",
+          "quantity_ml": 500,
+          "price_inr": 415,
+          "currency": "INR",
+          "stock_qty": 29,
+          "is_demo": true
+        }
+      ]
+    },
+    {
+      "product_id": "prod-cinnamon-apple",
+      "name": "Cinnamon Apple",
+      "category_id": "seasonal",
+      "price_inr": 179,
+      "currency": "INR",
+      "description": "A crunchy seasonal flavour concept inspired by cinnamon apple.",
+      "flavor_profile": "cinnamon apple, seasonal, silky",
+      "ingredients": [
+        "cinnamon",
+        "cream",
+        "milk",
+        "seasonal spice blend",
+        "sugar"
+      ],
+      "allergens": [
+        "milk"
+      ],
+      "dietary_tags": [
+        "vegetarian"
+      ],
+      "synonyms": [
+        "cinnamon apple",
+        "cinnamonapple",
+        "seasonal"
+      ],
+      "search_text": "cinnamon apple seasonal a crunchy seasonal flavour concept inspired by cinnamon apple. cinnamon apple, seasonal, silky cinnamon apple cinnamonapple seasonal vegetarian milk cream sugar seasonal spice blend cinnamon",
+      "seasonal": true,
+      "is_demo": true,
+      "demo_note": "Synthetic demo content only. Fictional example; verify before any real-world use.",
+      "variants": [
+        {
+          "variant_id": "prod-cinnamon-apple-mini",
+          "product_id": "prod-cinnamon-apple",
+          "sku": "FB-DEMO-CINNAMON-APPLE-MINI",
+          "size_label": "Mini cup",
+          "quantity_ml": 100,
+          "price_inr": 110,
+          "currency": "INR",
+          "stock_qty": 9,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-cinnamon-apple-regular",
+          "product_id": "prod-cinnamon-apple",
+          "sku": "FB-DEMO-CINNAMON-APPLE-REGULAR",
+          "size_label": "Regular tub",
+          "quantity_ml": 250,
+          "price_inr": 179,
+          "currency": "INR",
+          "stock_qty": 5,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-cinnamon-apple-share",
+          "product_id": "prod-cinnamon-apple",
+          "sku": "FB-DEMO-CINNAMON-APPLE-SHARE",
+          "size_label": "Share tub",
+          "quantity_ml": 500,
+          "price_inr": 320,
+          "currency": "INR",
+          "stock_qty": 32,
+          "is_demo": true
+        }
+      ]
+    },
+    {
+      "product_id": "prod-festive-plum",
+      "name": "Festive Plum",
+      "category_id": "seasonal",
+      "price_inr": 154,
+      "currency": "INR",
+      "description": "A lively seasonal flavour concept inspired by festive plum.",
+      "flavor_profile": "festive plum, seasonal, crunchy",
+      "ingredients": [
+        "cream",
+        "festive",
+        "milk",
+        "seasonal spice blend",
+        "sugar"
+      ],
+      "allergens": [
+        "milk"
+      ],
+      "dietary_tags": [
+        "vegetarian"
+      ],
+      "synonyms": [
+        "festive plum",
+        "festiveplum",
+        "seasonal"
+      ],
+      "search_text": "festive plum seasonal a lively seasonal flavour concept inspired by festive plum. festive plum, seasonal, crunchy festive plum festiveplum seasonal vegetarian milk cream sugar seasonal spice blend festive",
+      "seasonal": true,
+      "is_demo": true,
+      "demo_note": "Synthetic demo content only. Fictional example; verify before any real-world use.",
+      "variants": [
+        {
+          "variant_id": "prod-festive-plum-mini",
+          "product_id": "prod-festive-plum",
+          "sku": "FB-DEMO-FESTIVE-PLUM-MINI",
+          "size_label": "Mini cup",
+          "quantity_ml": 100,
+          "price_inr": 95,
+          "currency": "INR",
+          "stock_qty": 31,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-festive-plum-regular",
+          "product_id": "prod-festive-plum",
+          "sku": "FB-DEMO-FESTIVE-PLUM-REGULAR",
+          "size_label": "Regular tub",
+          "quantity_ml": 250,
+          "price_inr": 154,
+          "currency": "INR",
+          "stock_qty": 16,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-festive-plum-share",
+          "product_id": "prod-festive-plum",
+          "sku": "FB-DEMO-FESTIVE-PLUM-SHARE",
+          "size_label": "Share tub",
+          "quantity_ml": 500,
+          "price_inr": 275,
+          "currency": "INR",
+          "stock_qty": 24,
+          "is_demo": true
+        }
+      ]
+    },
+    {
+      "product_id": "prod-mango-sticky-rice",
+      "name": "Mango Sticky Rice",
+      "category_id": "seasonal",
+      "price_inr": 239,
+      "currency": "INR",
+      "description": "A smooth seasonal flavour concept inspired by mango sticky rice.",
+      "flavor_profile": "mango sticky rice, seasonal, aromatic",
+      "ingredients": [
+        "cream",
+        "mango",
+        "milk",
+        "seasonal spice blend",
+        "sugar"
+      ],
+      "allergens": [
+        "milk"
+      ],
+      "dietary_tags": [
+        "vegetarian"
+      ],
+      "synonyms": [
+        "mango sticky rice",
+        "mangostickyrice",
+        "seasonal"
+      ],
+      "search_text": "mango sticky rice seasonal a smooth seasonal flavour concept inspired by mango sticky rice. mango sticky rice, seasonal, aromatic mango sticky rice mangostickyrice seasonal vegetarian milk cream sugar seasonal spice blend mango",
+      "seasonal": true,
+      "is_demo": true,
+      "demo_note": "Synthetic demo content only. Fictional example; verify before any real-world use.",
+      "variants": [
+        {
+          "variant_id": "prod-mango-sticky-rice-mini",
+          "product_id": "prod-mango-sticky-rice",
+          "sku": "FB-DEMO-MANGO-STICKY-RICE-MINI",
+          "size_label": "Mini cup",
+          "quantity_ml": 100,
+          "price_inr": 150,
+          "currency": "INR",
+          "stock_qty": 22,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-mango-sticky-rice-regular",
+          "product_id": "prod-mango-sticky-rice",
+          "sku": "FB-DEMO-MANGO-STICKY-RICE-REGULAR",
+          "size_label": "Regular tub",
+          "quantity_ml": 250,
+          "price_inr": 239,
+          "currency": "INR",
+          "stock_qty": 9,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-mango-sticky-rice-share",
+          "product_id": "prod-mango-sticky-rice",
+          "sku": "FB-DEMO-MANGO-STICKY-RICE-SHARE",
+          "size_label": "Share tub",
+          "quantity_ml": 500,
+          "price_inr": 425,
+          "currency": "INR",
+          "stock_qty": 11,
+          "is_demo": true
+        }
+      ]
+    },
+    {
+      "product_id": "prod-coconut-vanilla",
+      "name": "Coconut Vanilla",
+      "category_id": "vegan",
+      "price_inr": 164,
+      "currency": "INR",
+      "description": "A lively vegan flavour concept inspired by coconut vanilla.",
+      "flavor_profile": "coconut vanilla, vegan, bright",
+      "ingredients": [
+        "coconut",
+        "coconut base",
+        "oat base",
+        "sugar"
+      ],
+      "allergens": [],
+      "dietary_tags": [
+        "dairy-free",
+        "vegan"
+      ],
+      "synonyms": [
+        "coconut vanilla",
+        "coconutvanilla",
+        "vegan"
+      ],
+      "search_text": "coconut vanilla vegan a lively vegan flavour concept inspired by coconut vanilla. coconut vanilla, vegan, bright coconut vanilla coconutvanilla vegan vegan dairy-free oat base coconut base sugar coconut",
+      "seasonal": false,
+      "is_demo": true,
+      "demo_note": "Synthetic demo content only. Fictional example; verify before any real-world use.",
+      "variants": [
+        {
+          "variant_id": "prod-coconut-vanilla-mini",
+          "product_id": "prod-coconut-vanilla",
+          "sku": "FB-DEMO-COCONUT-VANILLA-MINI",
+          "size_label": "Mini cup",
+          "quantity_ml": 100,
+          "price_inr": 100,
+          "currency": "INR",
+          "stock_qty": 23,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-coconut-vanilla-regular",
+          "product_id": "prod-coconut-vanilla",
+          "sku": "FB-DEMO-COCONUT-VANILLA-REGULAR",
+          "size_label": "Regular tub",
+          "quantity_ml": 250,
+          "price_inr": 164,
+          "currency": "INR",
+          "stock_qty": 23,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-coconut-vanilla-share",
+          "product_id": "prod-coconut-vanilla",
+          "sku": "FB-DEMO-COCONUT-VANILLA-SHARE",
+          "size_label": "Share tub",
+          "quantity_ml": 500,
+          "price_inr": 290,
+          "currency": "INR",
+          "stock_qty": 29,
+          "is_demo": true
+        }
+      ]
+    },
+    {
+      "product_id": "prod-vegan-dark-chocolate",
+      "name": "Vegan Dark Chocolate",
+      "category_id": "vegan",
+      "price_inr": 149,
+      "currency": "INR",
+      "description": "A crunchy vegan flavour concept inspired by vegan dark chocolate.",
+      "flavor_profile": "vegan dark chocolate, vegan, silky",
+      "ingredients": [
+        "coconut base",
+        "oat base",
+        "sugar",
+        "vegan"
+      ],
+      "allergens": [],
+      "dietary_tags": [
+        "dairy-free",
+        "vegan"
+      ],
+      "synonyms": [
+        "vegan",
+        "vegan dark chocolate",
+        "vegandarkchocolate"
+      ],
+      "search_text": "vegan dark chocolate vegan a crunchy vegan flavour concept inspired by vegan dark chocolate. vegan dark chocolate, vegan, silky vegan dark chocolate vegandarkchocolate vegan vegan dairy-free oat base coconut base sugar vegan",
+      "seasonal": false,
+      "is_demo": true,
+      "demo_note": "Synthetic demo content only. Fictional example; verify before any real-world use.",
+      "variants": [
+        {
+          "variant_id": "prod-vegan-dark-chocolate-mini",
+          "product_id": "prod-vegan-dark-chocolate",
+          "sku": "FB-DEMO-VEGAN-DARK-CHOCOLATE-MINI",
+          "size_label": "Mini cup",
+          "quantity_ml": 100,
+          "price_inr": 90,
+          "currency": "INR",
+          "stock_qty": 14,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-vegan-dark-chocolate-regular",
+          "product_id": "prod-vegan-dark-chocolate",
+          "sku": "FB-DEMO-VEGAN-DARK-CHOCOLATE-REGULAR",
+          "size_label": "Regular tub",
+          "quantity_ml": 250,
+          "price_inr": 149,
+          "currency": "INR",
+          "stock_qty": 21,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-vegan-dark-chocolate-share",
+          "product_id": "prod-vegan-dark-chocolate",
+          "sku": "FB-DEMO-VEGAN-DARK-CHOCOLATE-SHARE",
+          "size_label": "Share tub",
+          "quantity_ml": 500,
+          "price_inr": 265,
+          "currency": "INR",
+          "stock_qty": 22,
+          "is_demo": true
+        }
+      ]
+    },
+    {
+      "product_id": "prod-strawberry-oat",
+      "name": "Strawberry Oat",
+      "category_id": "vegan",
+      "price_inr": 159,
+      "currency": "INR",
+      "description": "A toasty vegan flavour concept inspired by strawberry oat.",
+      "flavor_profile": "strawberry oat, vegan, comforting",
+      "ingredients": [
+        "coconut base",
+        "oat base",
+        "strawberry",
+        "sugar"
+      ],
+      "allergens": [],
+      "dietary_tags": [
+        "dairy-free",
+        "vegan"
+      ],
+      "synonyms": [
+        "strawberry oat",
+        "strawberryoat",
+        "vegan"
+      ],
+      "search_text": "strawberry oat vegan a toasty vegan flavour concept inspired by strawberry oat. strawberry oat, vegan, comforting strawberry oat strawberryoat vegan vegan dairy-free oat base coconut base sugar strawberry",
+      "seasonal": false,
+      "is_demo": true,
+      "demo_note": "Synthetic demo content only. Fictional example; verify before any real-world use.",
+      "variants": [
+        {
+          "variant_id": "prod-strawberry-oat-mini",
+          "product_id": "prod-strawberry-oat",
+          "sku": "FB-DEMO-STRAWBERRY-OAT-MINI",
+          "size_label": "Mini cup",
+          "quantity_ml": 100,
+          "price_inr": 100,
+          "currency": "INR",
+          "stock_qty": 35,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-strawberry-oat-regular",
+          "product_id": "prod-strawberry-oat",
+          "sku": "FB-DEMO-STRAWBERRY-OAT-REGULAR",
+          "size_label": "Regular tub",
+          "quantity_ml": 250,
+          "price_inr": 159,
+          "currency": "INR",
+          "stock_qty": 18,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-strawberry-oat-share",
+          "product_id": "prod-strawberry-oat",
+          "sku": "FB-DEMO-STRAWBERRY-OAT-SHARE",
+          "size_label": "Share tub",
+          "quantity_ml": 500,
+          "price_inr": 285,
+          "currency": "INR",
+          "stock_qty": 4,
+          "is_demo": true
+        }
+      ]
+    },
+    {
+      "product_id": "prod-mango-coconut-sorbet",
+      "name": "Mango Coconut Sorbet",
+      "category_id": "vegan",
+      "price_inr": 204,
+      "currency": "INR",
+      "description": "A silky vegan flavour concept inspired by mango coconut sorbet.",
+      "flavor_profile": "mango coconut sorbet, vegan, comforting",
+      "ingredients": [
+        "coconut base",
+        "mango",
+        "oat base",
+        "sugar"
+      ],
+      "allergens": [],
+      "dietary_tags": [
+        "dairy-free",
+        "vegan"
+      ],
+      "synonyms": [
+        "mango coconut sorbet",
+        "mangococonutsorbet",
+        "vegan"
+      ],
+      "search_text": "mango coconut sorbet vegan a silky vegan flavour concept inspired by mango coconut sorbet. mango coconut sorbet, vegan, comforting mango coconut sorbet mangococonutsorbet vegan vegan dairy-free oat base coconut base sugar mango",
+      "seasonal": false,
+      "is_demo": true,
+      "demo_note": "Synthetic demo content only. Fictional example; verify before any real-world use.",
+      "variants": [
+        {
+          "variant_id": "prod-mango-coconut-sorbet-mini",
+          "product_id": "prod-mango-coconut-sorbet",
+          "sku": "FB-DEMO-MANGO-COCONUT-SORBET-MINI",
+          "size_label": "Mini cup",
+          "quantity_ml": 100,
+          "price_inr": 125,
+          "currency": "INR",
+          "stock_qty": 18,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-mango-coconut-sorbet-regular",
+          "product_id": "prod-mango-coconut-sorbet",
+          "sku": "FB-DEMO-MANGO-COCONUT-SORBET-REGULAR",
+          "size_label": "Regular tub",
+          "quantity_ml": 250,
+          "price_inr": 204,
+          "currency": "INR",
+          "stock_qty": 19,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-mango-coconut-sorbet-share",
+          "product_id": "prod-mango-coconut-sorbet",
+          "sku": "FB-DEMO-MANGO-COCONUT-SORBET-SHARE",
+          "size_label": "Share tub",
+          "quantity_ml": 500,
+          "price_inr": 365,
+          "currency": "INR",
+          "stock_qty": 8,
+          "is_demo": true
+        }
+      ]
+    },
+    {
+      "product_id": "prod-peanut-cocoa-oat",
+      "name": "Peanut Cocoa Oat",
+      "category_id": "vegan",
+      "price_inr": 169,
+      "currency": "INR",
+      "description": "A bright vegan flavour concept inspired by peanut cocoa oat.",
+      "flavor_profile": "peanut cocoa oat, vegan, lively",
+      "ingredients": [
+        "coconut base",
+        "oat base",
+        "peanut",
+        "sugar"
+      ],
+      "allergens": [],
+      "dietary_tags": [
+        "dairy-free",
+        "vegan"
+      ],
+      "synonyms": [
+        "peanut cocoa oat",
+        "peanutcocoaoat",
+        "vegan"
+      ],
+      "search_text": "peanut cocoa oat vegan a bright vegan flavour concept inspired by peanut cocoa oat. peanut cocoa oat, vegan, lively peanut cocoa oat peanutcocoaoat vegan vegan dairy-free oat base coconut base sugar peanut",
+      "seasonal": false,
+      "is_demo": true,
+      "demo_note": "Synthetic demo content only. Fictional example; verify before any real-world use.",
+      "variants": [
+        {
+          "variant_id": "prod-peanut-cocoa-oat-mini",
+          "product_id": "prod-peanut-cocoa-oat",
+          "sku": "FB-DEMO-PEANUT-COCOA-OAT-MINI",
+          "size_label": "Mini cup",
+          "quantity_ml": 100,
+          "price_inr": 105,
+          "currency": "INR",
+          "stock_qty": 6,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-peanut-cocoa-oat-regular",
+          "product_id": "prod-peanut-cocoa-oat",
+          "sku": "FB-DEMO-PEANUT-COCOA-OAT-REGULAR",
+          "size_label": "Regular tub",
+          "quantity_ml": 250,
+          "price_inr": 169,
+          "currency": "INR",
+          "stock_qty": 16,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-peanut-cocoa-oat-share",
+          "product_id": "prod-peanut-cocoa-oat",
+          "sku": "FB-DEMO-PEANUT-COCOA-OAT-SHARE",
+          "size_label": "Share tub",
+          "quantity_ml": 500,
+          "price_inr": 300,
+          "currency": "INR",
+          "stock_qty": 35,
+          "is_demo": true
+        }
+      ]
+    },
+    {
+      "product_id": "prod-matcha-almond",
+      "name": "Matcha Almond",
+      "category_id": "vegan",
+      "price_inr": 229,
+      "currency": "INR",
+      "description": "A crunchy vegan flavour concept inspired by matcha almond.",
+      "flavor_profile": "matcha almond, vegan, comforting",
+      "ingredients": [
+        "coconut base",
+        "matcha",
+        "oat base",
+        "sugar"
+      ],
+      "allergens": [],
+      "dietary_tags": [
+        "dairy-free",
+        "vegan"
+      ],
+      "synonyms": [
+        "matcha almond",
+        "matchaalmond",
+        "vegan"
+      ],
+      "search_text": "matcha almond vegan a crunchy vegan flavour concept inspired by matcha almond. matcha almond, vegan, comforting matcha almond matchaalmond vegan vegan dairy-free oat base coconut base sugar matcha",
+      "seasonal": false,
+      "is_demo": true,
+      "demo_note": "Synthetic demo content only. Fictional example; verify before any real-world use.",
+      "variants": [
+        {
+          "variant_id": "prod-matcha-almond-mini",
+          "product_id": "prod-matcha-almond",
+          "sku": "FB-DEMO-MATCHA-ALMOND-MINI",
+          "size_label": "Mini cup",
+          "quantity_ml": 100,
+          "price_inr": 140,
+          "currency": "INR",
+          "stock_qty": 8,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-matcha-almond-regular",
+          "product_id": "prod-matcha-almond",
+          "sku": "FB-DEMO-MATCHA-ALMOND-REGULAR",
+          "size_label": "Regular tub",
+          "quantity_ml": 250,
+          "price_inr": 229,
+          "currency": "INR",
+          "stock_qty": 27,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-matcha-almond-share",
+          "product_id": "prod-matcha-almond",
+          "sku": "FB-DEMO-MATCHA-ALMOND-SHARE",
+          "size_label": "Share tub",
+          "quantity_ml": 500,
+          "price_inr": 410,
+          "currency": "INR",
+          "stock_qty": 28,
+          "is_demo": true
+        }
+      ]
+    },
+    {
+      "product_id": "prod-raspberry-lemon-sorbet",
+      "name": "Raspberry Lemon Sorbet",
+      "category_id": "vegan",
+      "price_inr": 199,
+      "currency": "INR",
+      "description": "A crunchy vegan flavour concept inspired by raspberry lemon sorbet.",
+      "flavor_profile": "raspberry lemon sorbet, vegan, aromatic",
+      "ingredients": [
+        "coconut base",
+        "oat base",
+        "raspberry",
+        "sugar"
+      ],
+      "allergens": [],
+      "dietary_tags": [
+        "dairy-free",
+        "vegan"
+      ],
+      "synonyms": [
+        "raspberry lemon sorbet",
+        "raspberrylemonsorbet",
+        "vegan"
+      ],
+      "search_text": "raspberry lemon sorbet vegan a crunchy vegan flavour concept inspired by raspberry lemon sorbet. raspberry lemon sorbet, vegan, aromatic raspberry lemon sorbet raspberrylemonsorbet vegan vegan dairy-free oat base coconut base sugar raspberry",
+      "seasonal": false,
+      "is_demo": true,
+      "demo_note": "Synthetic demo content only. Fictional example; verify before any real-world use.",
+      "variants": [
+        {
+          "variant_id": "prod-raspberry-lemon-sorbet-mini",
+          "product_id": "prod-raspberry-lemon-sorbet",
+          "sku": "FB-DEMO-RASPBERRY-LEMON-SORBET-MINI",
+          "size_label": "Mini cup",
+          "quantity_ml": 100,
+          "price_inr": 125,
+          "currency": "INR",
+          "stock_qty": 32,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-raspberry-lemon-sorbet-regular",
+          "product_id": "prod-raspberry-lemon-sorbet",
+          "sku": "FB-DEMO-RASPBERRY-LEMON-SORBET-REGULAR",
+          "size_label": "Regular tub",
+          "quantity_ml": 250,
+          "price_inr": 199,
+          "currency": "INR",
+          "stock_qty": 13,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-raspberry-lemon-sorbet-share",
+          "product_id": "prod-raspberry-lemon-sorbet",
+          "sku": "FB-DEMO-RASPBERRY-LEMON-SORBET-SHARE",
+          "size_label": "Share tub",
+          "quantity_ml": 500,
+          "price_inr": 355,
+          "currency": "INR",
+          "stock_qty": 36,
+          "is_demo": true
+        }
+      ]
+    },
+    {
+      "product_id": "prod-banana-cinnamon",
+      "name": "Banana Cinnamon",
+      "category_id": "vegan",
+      "price_inr": 154,
+      "currency": "INR",
+      "description": "A toasty vegan flavour concept inspired by banana cinnamon.",
+      "flavor_profile": "banana cinnamon, vegan, lively",
+      "ingredients": [
+        "banana",
+        "coconut base",
+        "oat base",
+        "sugar"
+      ],
+      "allergens": [],
+      "dietary_tags": [
+        "dairy-free",
+        "vegan"
+      ],
+      "synonyms": [
+        "banana cinnamon",
+        "bananacinnamon",
+        "vegan"
+      ],
+      "search_text": "banana cinnamon vegan a toasty vegan flavour concept inspired by banana cinnamon. banana cinnamon, vegan, lively banana cinnamon bananacinnamon vegan vegan dairy-free oat base coconut base sugar banana",
+      "seasonal": false,
+      "is_demo": true,
+      "demo_note": "Synthetic demo content only. Fictional example; verify before any real-world use.",
+      "variants": [
+        {
+          "variant_id": "prod-banana-cinnamon-mini",
+          "product_id": "prod-banana-cinnamon",
+          "sku": "FB-DEMO-BANANA-CINNAMON-MINI",
+          "size_label": "Mini cup",
+          "quantity_ml": 100,
+          "price_inr": 95,
+          "currency": "INR",
+          "stock_qty": 27,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-banana-cinnamon-regular",
+          "product_id": "prod-banana-cinnamon",
+          "sku": "FB-DEMO-BANANA-CINNAMON-REGULAR",
+          "size_label": "Regular tub",
+          "quantity_ml": 250,
+          "price_inr": 154,
+          "currency": "INR",
+          "stock_qty": 32,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-banana-cinnamon-share",
+          "product_id": "prod-banana-cinnamon",
+          "sku": "FB-DEMO-BANANA-CINNAMON-SHARE",
+          "size_label": "Share tub",
+          "quantity_ml": 500,
+          "price_inr": 275,
+          "currency": "INR",
+          "stock_qty": 36,
+          "is_demo": true
+        }
+      ]
+    },
+    {
+      "product_id": "prod-vegan-coffee-oat",
+      "name": "Vegan Coffee Oat",
+      "category_id": "vegan",
+      "price_inr": 214,
+      "currency": "INR",
+      "description": "A lively vegan flavour concept inspired by vegan coffee oat.",
+      "flavor_profile": "vegan coffee oat, vegan, aromatic",
+      "ingredients": [
+        "coconut base",
+        "oat base",
+        "sugar",
+        "vegan"
+      ],
+      "allergens": [],
+      "dietary_tags": [
+        "dairy-free",
+        "vegan"
+      ],
+      "synonyms": [
+        "vegan",
+        "vegan coffee oat",
+        "vegancoffeeoat"
+      ],
+      "search_text": "vegan coffee oat vegan a lively vegan flavour concept inspired by vegan coffee oat. vegan coffee oat, vegan, aromatic vegan coffee oat vegancoffeeoat vegan vegan dairy-free oat base coconut base sugar vegan",
+      "seasonal": false,
+      "is_demo": true,
+      "demo_note": "Synthetic demo content only. Fictional example; verify before any real-world use.",
+      "variants": [
+        {
+          "variant_id": "prod-vegan-coffee-oat-mini",
+          "product_id": "prod-vegan-coffee-oat",
+          "sku": "FB-DEMO-VEGAN-COFFEE-OAT-MINI",
+          "size_label": "Mini cup",
+          "quantity_ml": 100,
+          "price_inr": 135,
+          "currency": "INR",
+          "stock_qty": 18,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-vegan-coffee-oat-regular",
+          "product_id": "prod-vegan-coffee-oat",
+          "sku": "FB-DEMO-VEGAN-COFFEE-OAT-REGULAR",
+          "size_label": "Regular tub",
+          "quantity_ml": 250,
+          "price_inr": 214,
+          "currency": "INR",
+          "stock_qty": 11,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-vegan-coffee-oat-share",
+          "product_id": "prod-vegan-coffee-oat",
+          "sku": "FB-DEMO-VEGAN-COFFEE-OAT-SHARE",
+          "size_label": "Share tub",
+          "quantity_ml": 500,
+          "price_inr": 380,
+          "currency": "INR",
+          "stock_qty": 27,
+          "is_demo": true
+        }
+      ]
+    },
+    {
+      "product_id": "prod-vegan-pistachio",
+      "name": "Vegan Pistachio",
+      "category_id": "vegan",
+      "price_inr": 174,
+      "currency": "INR",
+      "description": "A silky vegan flavour concept inspired by vegan pistachio.",
+      "flavor_profile": "vegan pistachio, vegan, rich",
+      "ingredients": [
+        "coconut base",
+        "oat base",
+        "sugar",
+        "vegan"
+      ],
+      "allergens": [],
+      "dietary_tags": [
+        "dairy-free",
+        "vegan"
+      ],
+      "synonyms": [
+        "vegan",
+        "vegan pistachio",
+        "veganpistachio"
+      ],
+      "search_text": "vegan pistachio vegan a silky vegan flavour concept inspired by vegan pistachio. vegan pistachio, vegan, rich vegan pistachio veganpistachio vegan vegan dairy-free oat base coconut base sugar vegan",
+      "seasonal": false,
+      "is_demo": true,
+      "demo_note": "Synthetic demo content only. Fictional example; verify before any real-world use.",
+      "variants": [
+        {
+          "variant_id": "prod-vegan-pistachio-mini",
+          "product_id": "prod-vegan-pistachio",
+          "sku": "FB-DEMO-VEGAN-PISTACHIO-MINI",
+          "size_label": "Mini cup",
+          "quantity_ml": 100,
+          "price_inr": 110,
+          "currency": "INR",
+          "stock_qty": 22,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-vegan-pistachio-regular",
+          "product_id": "prod-vegan-pistachio",
+          "sku": "FB-DEMO-VEGAN-PISTACHIO-REGULAR",
+          "size_label": "Regular tub",
+          "quantity_ml": 250,
+          "price_inr": 174,
+          "currency": "INR",
+          "stock_qty": 7,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-vegan-pistachio-share",
+          "product_id": "prod-vegan-pistachio",
+          "sku": "FB-DEMO-VEGAN-PISTACHIO-SHARE",
+          "size_label": "Share tub",
+          "quantity_ml": 500,
+          "price_inr": 310,
+          "currency": "INR",
+          "stock_qty": 22,
+          "is_demo": true
+        }
+      ]
+    },
+    {
+      "product_id": "prod-drumstick-crushed-it",
+      "name": "Drumstick Crushed It! Sundae Cones",
+      "category_id": "chocolate",
+      "price_inr": 299,
+      "currency": "INR",
+      "description": "Creamy cookies and cream ice cream inside a crisp sugar cone, topped with a rich chocolatey coating and crushed cookie crunch.",
+      "flavor_profile": "cookies & cream, chocolatey crunch, waffle cone",
+      "ingredients": [
+        "cream",
+        "milk",
+        "sugar",
+        "chocolate wafer crumbs",
+        "wheat flour",
+        "cocoa"
+      ],
+      "allergens": [
+        "milk",
+        "wheat",
+        "soy"
+      ],
+      "dietary_tags": [
+        "vegetarian"
+      ],
+      "synonyms": [
+        "drumstick",
+        "crushed it",
+        "sundae cones",
+        "cookies and cream cone"
+      ],
+      "search_text": "drumstick crushed it! sundae cones chocolate creamy cookies and cream ice cream inside a crisp sugar cone, topped with a rich chocolatey coating and crushed cookie crunch. cookies & cream, chocolatey crunch, waffle cone drumstick crushed it sundae cones cookies and cream cone vegetarian milk wheat soy cream milk sugar chocolate wafer crumbs wheat flour cocoa",
+      "seasonal": false,
+      "is_demo": true,
+      "demo_note": "Synthetic demo content only. Fictional example; verify before any real-world use.",
+      "variants": [
+        {
+          "variant_id": "prod-drumstick-crushed-it-mini",
+          "product_id": "prod-drumstick-crushed-it",
+          "sku": "FB-DEMO-DRUM-CRUSH-MINI",
+          "size_label": "Mini cup",
+          "quantity_ml": 100,
+          "price_inr": 179,
+          "currency": "INR",
+          "stock_qty": 16,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-drumstick-crushed-it-regular",
+          "product_id": "prod-drumstick-crushed-it",
+          "sku": "FB-DEMO-DRUM-CRUSH-REGULAR",
+          "size_label": "Regular tub",
+          "quantity_ml": 250,
+          "price_inr": 299,
+          "currency": "INR",
+          "stock_qty": 22,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-drumstick-crushed-it-share",
+          "product_id": "prod-drumstick-crushed-it",
+          "sku": "FB-DEMO-DRUM-CRUSH-SHARE",
+          "size_label": "Share tub",
+          "quantity_ml": 500,
+          "price_inr": 523,
+          "currency": "INR",
+          "stock_qty": 12,
+          "is_demo": true
+        }
+      ]
+    },
+    {
+      "product_id": "prod-drumstick-fudgy-brownie",
+      "name": "Drumstick Fudgy Brownie Batter Sundae Cones",
+      "category_id": "chocolate",
+      "price_inr": 319,
+      "currency": "INR",
+      "description": "Decadent brownie batter ice cream with a gooey fudge core, dipped in chocolatey coating with crunchy brownie pieces in a crisp cone.",
+      "flavor_profile": "fudge, brownie batter, rich chocolate",
+      "ingredients": [
+        "cream",
+        "milk",
+        "cocoa",
+        "brownie pieces",
+        "fudge center",
+        "wheat flour"
+      ],
+      "allergens": [
+        "milk",
+        "wheat",
+        "soy"
+      ],
+      "dietary_tags": [
+        "vegetarian"
+      ],
+      "synonyms": [
+        "drumstick",
+        "fudgy brownie",
+        "brownie batter cone",
+        "sundae cones"
+      ],
+      "search_text": "drumstick fudgy brownie batter sundae cones chocolate decadent brownie batter ice cream with a gooey fudge core, dipped in chocolatey coating with crunchy brownie pieces in a crisp cone. fudge, brownie batter, rich chocolate drumstick fudgy brownie brownie batter cone sundae cones vegetarian milk wheat soy cream milk cocoa brownie pieces fudge center wheat flour",
+      "seasonal": false,
+      "is_demo": true,
+      "demo_note": "Synthetic demo content only. Fictional example; verify before any real-world use.",
+      "variants": [
+        {
+          "variant_id": "prod-drumstick-fudgy-brownie-mini",
+          "product_id": "prod-drumstick-fudgy-brownie",
+          "sku": "FB-DEMO-DRUM-BROWNIE-MINI",
+          "size_label": "Mini cup",
+          "quantity_ml": 100,
+          "price_inr": 191,
+          "currency": "INR",
+          "stock_qty": 16,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-drumstick-fudgy-brownie-regular",
+          "product_id": "prod-drumstick-fudgy-brownie",
+          "sku": "FB-DEMO-DRUM-BROWNIE-REGULAR",
+          "size_label": "Regular tub",
+          "quantity_ml": 250,
+          "price_inr": 319,
+          "currency": "INR",
+          "stock_qty": 22,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-drumstick-fudgy-brownie-share",
+          "product_id": "prod-drumstick-fudgy-brownie",
+          "sku": "FB-DEMO-DRUM-BROWNIE-SHARE",
+          "size_label": "Share tub",
+          "quantity_ml": 500,
+          "price_inr": 558,
+          "currency": "INR",
+          "stock_qty": 12,
+          "is_demo": true
+        }
+      ]
+    },
+    {
+      "product_id": "prod-skinny-cow-vanilla-caramel",
+      "name": "Skinny Cow Vanilla Caramel Light Cones",
+      "category_id": "classic",
+      "price_inr": 279,
+      "currency": "INR",
+      "description": "Light vanilla ice cream swirled with golden caramel ribbons inside a chocolate-lined waffle cone—170 calories per cone.",
+      "flavor_profile": "light vanilla, golden caramel, crisp cone",
+      "ingredients": [
+        "skim milk",
+        "cream",
+        "caramel swirl",
+        "vanilla extract",
+        "waffle cone"
+      ],
+      "allergens": [
+        "milk",
+        "wheat",
+        "soy"
+      ],
+      "dietary_tags": [
+        "vegetarian",
+        "light"
+      ],
+      "synonyms": [
+        "skinny cow",
+        "vanilla caramel",
+        "light ice cream cones",
+        "i fell for vanilla caramel"
+      ],
+      "search_text": "skinny cow vanilla caramel light cones classic light vanilla ice cream swirled with golden caramel ribbons inside a chocolate-lined waffle cone—170 calories per cone. light vanilla, golden caramel, crisp cone skinny cow vanilla caramel light ice cream cones i fell for vanilla caramel vegetarian light milk wheat soy skim milk cream caramel swirl vanilla extract waffle cone",
+      "seasonal": false,
+      "is_demo": true,
+      "demo_note": "Synthetic demo content only. Fictional example; verify before any real-world use.",
+      "variants": [
+        {
+          "variant_id": "prod-skinny-cow-vanilla-caramel-mini",
+          "product_id": "prod-skinny-cow-vanilla-caramel",
+          "sku": "FB-DEMO-SKINNY-CARAMEL-MINI",
+          "size_label": "Mini cup",
+          "quantity_ml": 100,
+          "price_inr": 167,
+          "currency": "INR",
+          "stock_qty": 16,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-skinny-cow-vanilla-caramel-regular",
+          "product_id": "prod-skinny-cow-vanilla-caramel",
+          "sku": "FB-DEMO-SKINNY-CARAMEL-REGULAR",
+          "size_label": "Regular tub",
+          "quantity_ml": 250,
+          "price_inr": 279,
+          "currency": "INR",
+          "stock_qty": 22,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-skinny-cow-vanilla-caramel-share",
+          "product_id": "prod-skinny-cow-vanilla-caramel",
+          "sku": "FB-DEMO-SKINNY-CARAMEL-SHARE",
+          "size_label": "Share tub",
+          "quantity_ml": 500,
+          "price_inr": 488,
+          "currency": "INR",
+          "stock_qty": 12,
+          "is_demo": true
+        }
+      ]
+    },
+    {
+      "product_id": "prod-haagen-dazs-peanut-butter-brittle",
+      "name": "Häagen-Dazs Peanut Butter Brittle",
+      "category_id": "nut",
+      "price_inr": 399,
+      "currency": "INR",
+      "description": "Velvety peanut butter ice cream folded with ribbons of roasted peanut butter and crunchy caramelized peanut brittle pieces.",
+      "flavor_profile": "roasted peanut, caramelized brittle, creamy",
+      "ingredients": [
+        "cream",
+        "skim milk",
+        "roasted peanuts",
+        "sugar",
+        "peanut brittle",
+        "egg yolks"
+      ],
+      "allergens": [
+        "milk",
+        "peanuts",
+        "eggs"
+      ],
+      "dietary_tags": [
+        "vegetarian"
+      ],
+      "synonyms": [
+        "haagen-dazs",
+        "peanut butter brittle",
+        "peanut",
+        "brittle"
+      ],
+      "search_text": "häagen-dazs peanut butter brittle nut velvety peanut butter ice cream folded with ribbons of roasted peanut butter and crunchy caramelized peanut brittle pieces. roasted peanut, caramelized brittle, creamy haagen-dazs peanut butter brittle peanut brittle vegetarian milk peanuts eggs cream skim milk roasted peanuts sugar peanut brittle egg yolks",
+      "seasonal": true,
+      "is_demo": true,
+      "demo_note": "Synthetic demo content only. Fictional example; verify before any real-world use.",
+      "variants": [
+        {
+          "variant_id": "prod-haagen-dazs-peanut-butter-brittle-mini",
+          "product_id": "prod-haagen-dazs-peanut-butter-brittle",
+          "sku": "FB-DEMO-HD-PBB-MINI",
+          "size_label": "Mini cup",
+          "quantity_ml": 100,
+          "price_inr": 239,
+          "currency": "INR",
+          "stock_qty": 16,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-haagen-dazs-peanut-butter-brittle-regular",
+          "product_id": "prod-haagen-dazs-peanut-butter-brittle",
+          "sku": "FB-DEMO-HD-PBB-REGULAR",
+          "size_label": "Regular tub",
+          "quantity_ml": 250,
+          "price_inr": 399,
+          "currency": "INR",
+          "stock_qty": 22,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-haagen-dazs-peanut-butter-brittle-share",
+          "product_id": "prod-haagen-dazs-peanut-butter-brittle",
+          "sku": "FB-DEMO-HD-PBB-SHARE",
+          "size_label": "Share tub",
+          "quantity_ml": 500,
+          "price_inr": 698,
+          "currency": "INR",
+          "stock_qty": 12,
+          "is_demo": true
+        }
+      ]
+    },
+    {
+      "product_id": "prod-haagen-dazs-salted-brown-butter",
+      "name": "Häagen-Dazs Salted Brown Butter Cookie",
+      "category_id": "classic",
+      "price_inr": 399,
+      "currency": "INR",
+      "description": "Toasted brown butter ice cream balanced with a hint of sea salt and generous chunks of baked chocolate chip cookies.",
+      "flavor_profile": "brown butter, sea salt, chocolate chip cookie",
+      "ingredients": [
+        "cream",
+        "milk",
+        "brown butter",
+        "chocolate chip cookie pieces",
+        "sea salt"
+      ],
+      "allergens": [
+        "milk",
+        "wheat",
+        "eggs",
+        "soy"
+      ],
+      "dietary_tags": [
+        "vegetarian"
+      ],
+      "synonyms": [
+        "haagen-dazs",
+        "salted brown butter cookie",
+        "brown butter",
+        "cookie"
+      ],
+      "search_text": "häagen-dazs salted brown butter cookie classic toasted brown butter ice cream balanced with a hint of sea salt and generous chunks of baked chocolate chip cookies. brown butter, sea salt, chocolate chip cookie haagen-dazs salted brown butter cookie brown butter cookie vegetarian milk wheat eggs soy cream milk brown butter chocolate chip cookie pieces sea salt",
+      "seasonal": false,
+      "is_demo": true,
+      "demo_note": "Synthetic demo content only. Fictional example; verify before any real-world use.",
+      "variants": [
+        {
+          "variant_id": "prod-haagen-dazs-salted-brown-butter-mini",
+          "product_id": "prod-haagen-dazs-salted-brown-butter",
+          "sku": "FB-DEMO-HD-SBBC-MINI",
+          "size_label": "Mini cup",
+          "quantity_ml": 100,
+          "price_inr": 239,
+          "currency": "INR",
+          "stock_qty": 16,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-haagen-dazs-salted-brown-butter-regular",
+          "product_id": "prod-haagen-dazs-salted-brown-butter",
+          "sku": "FB-DEMO-HD-SBBC-REGULAR",
+          "size_label": "Regular tub",
+          "quantity_ml": 250,
+          "price_inr": 399,
+          "currency": "INR",
+          "stock_qty": 22,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-haagen-dazs-salted-brown-butter-share",
+          "product_id": "prod-haagen-dazs-salted-brown-butter",
+          "sku": "FB-DEMO-HD-SBBC-SHARE",
+          "size_label": "Share tub",
+          "quantity_ml": 500,
+          "price_inr": 698,
+          "currency": "INR",
+          "stock_qty": 12,
+          "is_demo": true
+        }
+      ]
+    },
+    {
+      "product_id": "prod-haagen-dazs-summer-berry-cones",
+      "name": "Häagen-Dazs Summer Berry Belgian Waffle Cones",
+      "category_id": "fruit",
+      "price_inr": 429,
+      "currency": "INR",
+      "description": "Sweet strawberry and raspberry ice cream swirled with berry sauce inside a crisp Belgian waffle cone.",
+      "flavor_profile": "strawberry, raspberry, Belgian waffle cone",
+      "ingredients": [
+        "cream",
+        "strawberries",
+        "raspberries",
+        "sugar",
+        "belgian waffle cone"
+      ],
+      "allergens": [
+        "milk",
+        "wheat",
+        "soy"
+      ],
+      "dietary_tags": [
+        "vegetarian"
+      ],
+      "synonyms": [
+        "haagen-dazs",
+        "summer berry",
+        "belgian waffle cones",
+        "berry cone"
+      ],
+      "search_text": "häagen-dazs summer berry belgian waffle cones fruit sweet strawberry and raspberry ice cream swirled with berry sauce inside a crisp belgian waffle cone. strawberry, raspberry, belgian waffle cone haagen-dazs summer berry belgian waffle cones berry cone vegetarian milk wheat soy cream strawberries raspberries sugar belgian waffle cone",
+      "seasonal": true,
+      "is_demo": true,
+      "demo_note": "Synthetic demo content only. Fictional example; verify before any real-world use.",
+      "variants": [
+        {
+          "variant_id": "prod-haagen-dazs-summer-berry-cones-mini",
+          "product_id": "prod-haagen-dazs-summer-berry-cones",
+          "sku": "FB-DEMO-HD-BERRYCONE-MINI",
+          "size_label": "Mini cup",
+          "quantity_ml": 100,
+          "price_inr": 257,
+          "currency": "INR",
+          "stock_qty": 16,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-haagen-dazs-summer-berry-cones-regular",
+          "product_id": "prod-haagen-dazs-summer-berry-cones",
+          "sku": "FB-DEMO-HD-BERRYCONE-REGULAR",
+          "size_label": "Regular tub",
+          "quantity_ml": 250,
+          "price_inr": 429,
+          "currency": "INR",
+          "stock_qty": 22,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-haagen-dazs-summer-berry-cones-share",
+          "product_id": "prod-haagen-dazs-summer-berry-cones",
+          "sku": "FB-DEMO-HD-BERRYCONE-SHARE",
+          "size_label": "Share tub",
+          "quantity_ml": 500,
+          "price_inr": 751,
+          "currency": "INR",
+          "stock_qty": 12,
+          "is_demo": true
+        }
+      ]
+    },
+    {
+      "product_id": "prod-haagen-dazs-mini-dulce-de-leche",
+      "name": "Häagen-Dazs Mini Dulce De Leche Bars",
+      "category_id": "seasonal",
+      "price_inr": 449,
+      "currency": "INR",
+      "description": "Creamy dulce de leche ice cream swirled with thick caramel ribbons and dipped in smooth milk chocolate—bite-sized 6-pack.",
+      "flavor_profile": "dulce de leche, caramel swirl, milk chocolate",
+      "ingredients": [
+        "cream",
+        "sweetened condensed milk",
+        "caramel",
+        "milk chocolate",
+        "cocoa butter"
+      ],
+      "allergens": [
+        "milk",
+        "soy"
+      ],
+      "dietary_tags": [
+        "vegetarian"
+      ],
+      "synonyms": [
+        "haagen-dazs",
+        "mini bars",
+        "dulce de leche",
+        "caramel bars"
+      ],
+      "search_text": "häagen-dazs mini dulce de leche bars seasonal creamy dulce de leche ice cream swirled with thick caramel ribbons and dipped in smooth milk chocolate—bite-sized 6-pack. dulce de leche, caramel swirl, milk chocolate haagen-dazs mini bars dulce de leche caramel bars vegetarian milk soy cream sweetened condensed milk caramel milk chocolate cocoa butter",
+      "seasonal": true,
+      "is_demo": true,
+      "demo_note": "Synthetic demo content only. Fictional example; verify before any real-world use.",
+      "variants": [
+        {
+          "variant_id": "prod-haagen-dazs-mini-dulce-de-leche-mini",
+          "product_id": "prod-haagen-dazs-mini-dulce-de-leche",
+          "sku": "FB-DEMO-HD-DULCE-MINI",
+          "size_label": "Mini cup",
+          "quantity_ml": 100,
+          "price_inr": 269,
+          "currency": "INR",
+          "stock_qty": 16,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-haagen-dazs-mini-dulce-de-leche-regular",
+          "product_id": "prod-haagen-dazs-mini-dulce-de-leche",
+          "sku": "FB-DEMO-HD-DULCE-REGULAR",
+          "size_label": "Regular tub",
+          "quantity_ml": 250,
+          "price_inr": 449,
+          "currency": "INR",
+          "stock_qty": 22,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-haagen-dazs-mini-dulce-de-leche-share",
+          "product_id": "prod-haagen-dazs-mini-dulce-de-leche",
+          "sku": "FB-DEMO-HD-DULCE-SHARE",
+          "size_label": "Share tub",
+          "quantity_ml": 500,
+          "price_inr": 786,
+          "currency": "INR",
+          "stock_qty": 12,
+          "is_demo": true
+        }
+      ]
+    },
+    {
+      "product_id": "prod-haagen-dazs-mini-vanilla-milk-choc",
+      "name": "Häagen-Dazs Mini Vanilla Milk Chocolate Bars",
+      "category_id": "classic",
+      "price_inr": 449,
+      "currency": "INR",
+      "description": "Rich Madagascar vanilla bean ice cream coated in crisp, silky milk chocolate on a stick for an effortless classic treat.",
+      "flavor_profile": "Madagascar vanilla, crisp milk chocolate",
+      "ingredients": [
+        "cream",
+        "milk",
+        "vanilla bean",
+        "milk chocolate",
+        "sugar",
+        "egg yolks"
+      ],
+      "allergens": [
+        "milk",
+        "eggs",
+        "soy"
+      ],
+      "dietary_tags": [
+        "vegetarian"
+      ],
+      "synonyms": [
+        "haagen-dazs",
+        "mini bars",
+        "vanilla milk chocolate",
+        "ice cream bars"
+      ],
+      "search_text": "häagen-dazs mini vanilla milk chocolate bars classic rich madagascar vanilla bean ice cream coated in crisp, silky milk chocolate on a stick for an effortless classic treat. madagascar vanilla, crisp milk chocolate haagen-dazs mini bars vanilla milk chocolate ice cream bars vegetarian milk eggs soy cream milk vanilla bean milk chocolate sugar egg yolks",
+      "seasonal": false,
+      "is_demo": true,
+      "demo_note": "Synthetic demo content only. Fictional example; verify before any real-world use.",
+      "variants": [
+        {
+          "variant_id": "prod-haagen-dazs-mini-vanilla-milk-choc-mini",
+          "product_id": "prod-haagen-dazs-mini-vanilla-milk-choc",
+          "sku": "FB-DEMO-HD-VMC-MINI",
+          "size_label": "Mini cup",
+          "quantity_ml": 100,
+          "price_inr": 269,
+          "currency": "INR",
+          "stock_qty": 16,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-haagen-dazs-mini-vanilla-milk-choc-regular",
+          "product_id": "prod-haagen-dazs-mini-vanilla-milk-choc",
+          "sku": "FB-DEMO-HD-VMC-REGULAR",
+          "size_label": "Regular tub",
+          "quantity_ml": 250,
+          "price_inr": 449,
+          "currency": "INR",
+          "stock_qty": 22,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-haagen-dazs-mini-vanilla-milk-choc-share",
+          "product_id": "prod-haagen-dazs-mini-vanilla-milk-choc",
+          "sku": "FB-DEMO-HD-VMC-SHARE",
+          "size_label": "Share tub",
+          "quantity_ml": 500,
+          "price_inr": 786,
+          "currency": "INR",
+          "stock_qty": 12,
+          "is_demo": true
+        }
+      ]
+    },
+    {
+      "product_id": "prod-haagen-dazs-passion-fruit-pear",
+      "name": "Häagen-Dazs Passionfruit & Sweet Pear Sorbet",
+      "category_id": "vegan",
+      "price_inr": 379,
+      "currency": "INR",
+      "description": "Refreshing non-dairy sorbet blending tangy tropical passion fruit with smooth, orchard-sweet pear.",
+      "flavor_profile": "tangy passion fruit, sweet pear, non-dairy",
+      "ingredients": [
+        "water",
+        "pear puree",
+        "passion fruit juice",
+        "cane sugar",
+        "lemon juice"
+      ],
+      "allergens": [],
+      "dietary_tags": [
+        "vegan",
+        "non-dairy",
+        "dairy-free"
+      ],
+      "synonyms": [
+        "haagen-dazs",
+        "passion fruit",
+        "sweet pear",
+        "sorbet",
+        "non-dairy"
+      ],
+      "search_text": "häagen-dazs passion fruit & sweet pear sorbet vegan refreshing non-dairy sorbet blending tangy tropical passion fruit with smooth, orchard-sweet pear. tangy passion fruit, sweet pear, non-dairy haagen-dazs passion fruit sweet pear sorbet non-dairy vegan non-dairy dairy-free  water pear puree passion fruit juice cane sugar lemon juice",
+      "seasonal": false,
+      "is_demo": true,
+      "demo_note": "Synthetic demo content only. Fictional example; verify before any real-world use.",
+      "variants": [
+        {
+          "variant_id": "prod-haagen-dazs-passion-fruit-pear-mini",
+          "product_id": "prod-haagen-dazs-passion-fruit-pear",
+          "sku": "FB-DEMO-HD-PFP-MINI",
+          "size_label": "Mini cup",
+          "quantity_ml": 100,
+          "price_inr": 227,
+          "currency": "INR",
+          "stock_qty": 16,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-haagen-dazs-passion-fruit-pear-regular",
+          "product_id": "prod-haagen-dazs-passion-fruit-pear",
+          "sku": "FB-DEMO-HD-PFP-REGULAR",
+          "size_label": "Regular tub",
+          "quantity_ml": 250,
+          "price_inr": 379,
+          "currency": "INR",
+          "stock_qty": 22,
+          "is_demo": true
+        },
+        {
+          "variant_id": "prod-haagen-dazs-passion-fruit-pear-share",
+          "product_id": "prod-haagen-dazs-passion-fruit-pear",
+          "sku": "FB-DEMO-HD-PFP-SHARE",
+          "size_label": "Share tub",
+          "quantity_ml": 500,
+          "price_inr": 663,
+          "currency": "INR",
+          "stock_qty": 12,
+          "is_demo": true
+        }
+      ]
+    }
+  ]
+}

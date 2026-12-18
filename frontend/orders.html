@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#fffaf5">
+    <title>My Orders | FrostBite Creamery</title>
+    <link rel="icon" type="image/png" href="assets/frostbite-favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="orders-page">
+    <div class="announcement-bar" role="region" aria-label="Store promotion">
+        <p>⚡ Delivery in 15–20 mins across Mumbai · Free express shipping above ₹499 · −18°C dry-ice packed</p>
+    </div>
+    <header class="site-header">
+        <div class="navbar">
+            <div class="brand-group">
+                <button class="menu-trigger" id="open-menu" type="button" aria-label="Open navigation menu"
+                    aria-controls="navigation-drawer" aria-expanded="false">
+                    <span aria-hidden="true">☰</span>
+                </button>
+                <a class="brand" href="/" aria-label="FrostBite home">
+                    <img class="brand-logo" src="assets/frostbite-logo.webp" alt="" width="40" height="40">
+                    <span>Frost<span>Bite</span></span>
+                </a>
+            </div>
+
+            <button class="delivery-location" id="open-address" type="button" aria-haspopup="dialog"
+                aria-controls="address-dialog">
+                <span class="delivery-location-icon" aria-hidden="true">⌖</span>
+                <span class="delivery-location-copy">
+                    <span>⚡ Express 18 mins</span>
+                    <strong>Mumbai · 400053</strong>
+                </span>
+                <span class="delivery-location-chevron" aria-hidden="true">⌄</span>
+            </button>
+
+            <form class="header-search" id="search-form" role="search">
+                <label class="sr-only" for="product-search">Search ice cream flavours</label>
+                <label class="sr-only" for="search-category">Search in category</label>
+                <select id="search-category" aria-label="Search category">
+                    <option value="">All flavours</option>
+                </select>
+                <input id="product-search" type="search" placeholder="Search flavours, ingredients and more" autocomplete="off">
+                <span class="search-icon" aria-hidden="true">⌕</span>
+                <button type="submit">Search</button>
+            </form>
+
+            <div class="header-actions">
+                <button class="login-button" id="open-login" type="button">
+                    <span aria-hidden="true">♙</span>
+                    <span id="open-login-label">Login</span>
+                </button>
+                <button class="cart-button" type="button" aria-label="Open cart">
+                    <span class="cart-icon">🛒</span>
+                    <span>Cart</span>
+                    <strong id="cart-count">0</strong>
+                </button>
+            </div>
+        </div>
+
+        <nav class="category-nav" aria-label="Store navigation and flavour categories">
+            <div class="category-nav-group category-nav-left">
+                <a href="/">Home</a>
+                <button type="button" class="active" data-category-nav="">All flavours</button>
+                <button type="button" data-category-nav="classic">Classic</button>
+                <button type="button" data-category-nav="fruit">Fruit</button>
+                <button type="button" data-category-nav="chocolate">Chocolate</button>
+            </div>
+            <a class="nav-emblem" href="/" aria-label="FrostBite Creamery home">
+                <img src="assets/frostbite-emblem.webp" alt="FrostBite Creamery" width="104" height="104">
+            </a>
+            <div class="category-nav-group category-nav-right">
+                <button type="button" data-category-nav="nut">Nutty</button>
+                <button type="button" data-category-nav="seasonal">Seasonal</button>
+                <button type="button" data-category-nav="vegan">Vegan</button>
+                <a href="/orders.html" aria-current="page">My Orders</a>
+                <a href="/#about">About</a>
+                <a href="/#contact">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <dialog class="address-dialog" id="address-dialog" aria-labelledby="address-dialog-title">
+        <div class="address-dialog-header">
+            <div>
+                <p class="eyebrow">Delivery details &amp; ETA</p>
+                <h2 id="address-dialog-title">Delivery Address &amp; ETA</h2>
+            </div>
+            <button class="address-dialog-close" id="close-address" type="button" aria-label="Close address details">×</button>
+        </div>
+        <div class="address-eta-preview" id="address-eta-preview" role="status" aria-live="polite">
+            ⚡ Express 15–20 mins · Mumbai · 400053
+        </div>
+        <form class="address-form" id="address-form" novalidate>
+            <div class="address-form-field">
+                <label class="address-field-label" for="address-name">Recipient Name</label>
+                <input id="address-name" name="name" type="text" maxlength="80" placeholder="e.g. Asha Rao" autocomplete="name" required>
+            </div>
+            <div class="address-form-field">
+                <label class="address-field-label" for="address-line">Flat / Street Address</label>
+                <input id="address-line" name="addressLine" type="text" maxlength="160" placeholder="Flat 12B, Palm Grove Lane" autocomplete="street-address" required>
+            </div>
+            <div class="address-form-row">
+                <div class="address-form-field">
+                    <label class="address-field-label" for="address-area">Area / Landmark</label>
+                    <input id="address-area" name="area" type="text" maxlength="80" placeholder="Andheri West" autocomplete="address-level2">
+                </div>
+                <div class="address-form-field">
+                    <label class="address-field-label" for="address-pincode">6-digit Pincode</label>
+                    <input id="address-pincode" name="pincode" type="text" inputmode="numeric" maxlength="6" placeholder="400053" autocomplete="postal-code" required>
+                </div>
+            </div>
+            <div class="address-form-field">
+                <label class="address-field-label" for="address-phone">Mobile Number</label>
+                <input id="address-phone" name="phone" type="tel" inputmode="numeric" maxlength="14" placeholder="9876543210" autocomplete="tel" required>
+            </div>
+            <p class="address-save-status" id="address-save-status" role="status" aria-live="polite" hidden></p>
+            <button class="address-save-button" id="address-save-button" type="submit">Save Address &amp; Update ETA</button>
+        </form>
+        <div class="address-hub">
+            <p class="eyebrow">FrostBite Creamery hub</p>
+            <address>
+                <strong>FrostBite Creamery · Cold-Chain Hub</strong>
+                <span>Unit 4, Logistics Park</span>
+                <span>18 MIDC Service Road, Andheri East</span>
+                <span>Mumbai, Maharashtra 400093</span>
+            </address>
+        </div>
+        <p class="address-demo-note">Live ETA updates automatically by delivery pincode across Mumbai &amp; nearby serviceable zones.</p>
+    </dialog>
+
+    <div class="navigation-overlay" id="navigation-overlay" aria-hidden="true">
+        <aside class="navigation-drawer" id="navigation-drawer" role="dialog" aria-modal="true"
+            aria-labelledby="drawer-title">
+            <div class="drawer-header">
+                <div class="drawer-greeting">
+                    <span class="drawer-avatar" aria-hidden="true">♙</span>
+                    <p id="drawer-title">Hello, welcome to FrostBite</p>
+                </div>
+                <button class="drawer-close" id="close-menu" type="button" aria-label="Close navigation menu">×</button>
+            </div>
+            <div class="drawer-content">
+                <button class="drawer-login" id="drawer-login" type="button">Sign in to your account <span>›</span></button>
+                <section class="drawer-section">
+                    <h2>Explore flavours</h2>
+                    <button class="drawer-link" type="button" data-drawer-category="">All flavours <span>›</span></button>
+                    <div id="drawer-categories"></div>
+                </section>
+                <section class="drawer-section">
+                    <h2>Discover FrostBite</h2>
+                    <a class="drawer-link" href="/orders.html">My Orders <span>›</span></a>
+                    <a class="drawer-link" href="/#about">Our creamery <span>›</span></a>
+                    <a class="drawer-link" href="/#contact">Contact us <span>›</span></a>
+                </section>
+            </div>
+        </aside>
+    </div>
+
+    <main>
+        <section class="orders-section" id="orders" aria-labelledby="orders-title">
+            <div class="orders-header-banner">
+                <div class="orders-header-copy">
+                    <div class="orders-heading">
+                        <div>
+                            <p class="eyebrow">Shopping history &amp; live tracking</p>
+                            <h1 id="orders-title">Shopping history</h1>
+                        </div>
+                        <button class="button button-outline view-cart" type="button">View Cart <span>🛒</span></button>
+                    </div>
+                    <div class="orders-heading orders-meta">
+                        <span class="tracking-badge">⚡ 15–20 min express</span>
+                        <a class="orders-back-link" href="/">Continue shopping</a>
+                    </div>
+                    <p class="orders-disclaimer">Express cold-chain delivery in 15–20 minutes from our Andheri East dark store, packed at −18°C with dry ice.</p>
+                </div>
+                <div class="orders-header-mascot">
+                    <img class="mascot-art" src="assets/mascot/frosty-delivery.webp"
+                        alt="Frosty delivering your cold-chain ice cream box"
+                        width="160" height="160" decoding="async">
+                </div>
+            </div>
+            <div class="shopping-history-summary" id="shopping-history-summary" hidden></div>
+            <div class="orders-list" id="orders-list" aria-live="polite">
+                <p class="orders-empty">Sign in to see your orders and simulated delivery timeline.</p>
+            </div>
+            <button class="orders-signin" id="orders-signin" type="button">Sign in to view orders</button>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a class="brand" href="/">
+                    <img class="brand-logo" src="assets/frostbite-logo.webp" alt="" width="40" height="40">
+                    <span>Frost<span>Bite</span></span>
+                </a>
+                <p>Small-batch scoops, sundae cones, pints, and non-dairy sorbets packed at −18°C for melt-free doorstep delivery across Mumbai.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Explore</h3>
+                <ul>
+                    <li><a href="/#flavours">All flavours</a></li>
+                    <li><a href="/orders.html">My Orders</a></li>
+                    <li><a href="/#about">Our creamery</a></li>
+                    <li><a href="/#contact">Contact us</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Cold-Chain Hours</h3>
+                <ul>
+                    <li>Mon – Sun: 10:00 AM – 11:30 PM</li>
+                    <li>Andheri East Cold-Chain Hub</li>
+                    <li>Mumbai · 400053 &amp; nearby</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 FrostBite Creamery. Crafted fresh every day.</p>
+        </div>
+    </footer>
+
+    <div class="cart-overlay" aria-hidden="true">
+        <aside class="cart-panel" role="dialog" aria-modal="true" aria-label="Shopping cart">
+            <div class="cart-header">
+                <h2>Your Cart</h2>
+                <div class="cart-header-actions">
+                    <button class="clear-cart-button" id="clear-cart-button" type="button" hidden>Clear cart</button>
+                    <button class="close-cart" type="button" aria-label="Close cart">×</button>
+                </div>
+            </div>
+            <div class="cart-eta-banner" id="cart-eta-banner">
+                <strong>⚡ Arriving in 15–20 mins</strong>
+                <span id="cart-free-shipping-text">Add ₹499 more for FREE express delivery</span>
+                <div class="cart-eta-progress"><div class="cart-eta-progress-bar" id="cart-eta-progress-bar"></div></div>
+            </div>
+            <p class="cart-help">Your guest cart stays in this browser. Sign in to sync it to your account.</p>
+            <div class="cart-items">
+                <div class="empty-cart-state">
+                    <img class="mascot-art empty-cart-mascot" src="assets/mascot/frosty-sad.webp"
+                        alt="Frosty looking wistful beside an empty cone" width="136" height="136" loading="lazy" decoding="async">
+                    <p class="empty-cart">Your cart is feeling a little empty.</p>
+                </div>
+            </div>
+            <p class="cart-status" id="cart-status" role="status" aria-live="polite"></p>
+            <div class="cart-total">
+                <span>Total</span>
+                <strong id="cart-total">₹0</strong>
+            </div>
+            <section class="payment-desk" id="payment-desk" hidden aria-label="Payment Desk">
+                <div class="payment-desk-header">
+                    <h3>Payment Desk</h3>
+                    <span id="payment-desk-amount">₹0</span>
+                </div>
+                <p class="payment-desk-breakdown" id="payment-desk-breakdown"></p>
+                <div class="payment-fields" id="payment-phone-field">
+                    <label class="payment-field-label" for="payment-phone">Mobile number (for delivery OTP)</label>
+                    <input id="payment-phone" type="tel" inputmode="numeric" maxlength="14" placeholder="9876543210" autocomplete="tel" aria-describedby="error-phone" required>
+                    <p class="field-error" id="error-phone" hidden></p>
+                </div>
+                <div class="payment-fields" id="payment-address-fields">
+                    <label class="payment-field-label" for="payment-address-line">Delivery address (Flat / Street)</label>
+                    <input id="payment-address-line" type="text" maxlength="160" placeholder="Flat 12B, Palm Grove Lane" autocomplete="street-address" aria-describedby="error-address" required>
+                    <p class="field-error" id="error-address" hidden></p>
+                    <div class="payment-card-row payment-address-row">
+                        <div>
+                            <label class="payment-field-label" for="payment-area">Area / Landmark</label>
+                            <input id="payment-area" type="text" maxlength="80" placeholder="Andheri West" autocomplete="address-level2">
+                        </div>
+                        <div>
+                            <label class="payment-field-label" for="payment-pincode">6-digit Pincode</label>
+                            <input id="payment-pincode" type="text" inputmode="numeric" maxlength="6" placeholder="400053" autocomplete="postal-code" aria-describedby="error-pincode" required>
+                            <p class="field-error" id="error-pincode" hidden></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="payment-methods" role="radiogroup" aria-label="Payment method">
+                    <label class="payment-method-option">
+                        <input type="radio" name="payment-method" value="upi" checked>
+                        <span>UPI (GPay / PhonePe / Paytm)</span>
+                    </label>
+                    <label class="payment-method-option">
+                        <input type="radio" name="payment-method" value="card">
+                        <span>Credit / Debit Card</span>
+                    </label>
+                    <label class="payment-method-option">
+                        <input type="radio" name="payment-method" value="cod">
+                        <span>Cash / UPI on Delivery</span>
+                    </label>
+                </div>
+                <div class="payment-fields" id="payment-upi-fields">
+                    <label class="payment-field-label" for="payment-upi-id">UPI ID</label>
+                    <input id="payment-upi-id" type="text" placeholder="yourname@okaxis" autocomplete="off" aria-describedby="error-upi-id" required>
+                    <p class="field-error" id="error-upi-id" hidden></p>
+                </div>
+                <div class="payment-fields" id="payment-card-fields" hidden>
+                    <label class="payment-field-label" for="payment-card-number">Card number</label>
+                    <input id="payment-card-number" type="text" inputmode="numeric" maxlength="23" placeholder="4242 4242 4242 4242" autocomplete="off" aria-describedby="error-card-number">
+                    <p class="field-error" id="error-card-number" hidden></p>
+                    <div class="payment-card-row">
+                        <div>
+                            <label class="payment-field-label" for="payment-card-expiry">Expiry</label>
+                            <input id="payment-card-expiry" type="text" inputmode="numeric" maxlength="5" placeholder="12/28" autocomplete="off" aria-describedby="error-card-expiry">
+                            <p class="field-error" id="error-card-expiry" hidden></p>
+                        </div>
+                        <div>
+                            <label class="payment-field-label" for="payment-card-cvv">CVV</label>
+                            <input id="payment-card-cvv" type="password" inputmode="numeric" maxlength="4" placeholder="123" autocomplete="off" aria-describedby="error-card-cvv">
+                            <p class="field-error" id="error-card-cvv" hidden></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="payment-fields" id="payment-cod-fields" hidden>
+                    <label class="payment-cod-check" for="payment-cod-confirm">
+                        <input id="payment-cod-confirm" type="checkbox" aria-describedby="error-cod-confirm">
+                        <span>I confirm this express perishable order and will pay on delivery</span>
+                    </label>
+                    <p class="field-error" id="error-cod-confirm" hidden></p>
+                </div>
+                <div class="payment-desk-actions">
+                    <button class="checkout-button" id="payment-submit-button" type="button">Pay &amp; Place Express Order</button>
+                    <button class="payment-back-button" id="payment-back-button" type="button">Back to cart</button>
+                </div>
+            </section>
+            <section class="order-receipt-card" id="order-receipt" hidden aria-live="polite" aria-label="Order receipt"></section>
+            <button class="checkout-button" id="checkout-button" type="button">Proceed to Payment Desk</button>
+            <p class="checkout-note">Express 15–20 min cold-chain delivery with live order tracking.</p>
+        </aside>
+    </div>
+
+    <div class="login-overlay" id="login-overlay" aria-hidden="true">
+        <section class="login-dialog" role="dialog" aria-modal="true" aria-labelledby="login-title">
+            <button class="login-close" id="close-login" type="button" aria-label="Close login">×</button>
+            <div class="login-welcome">
+                <p class="eyebrow">Welcome to FrostBite</p>
+                <h2>Good scoops.<br>Good to see you.</h2>
+                <img class="mascot-art login-illustration login-modal-mascot" src="assets/mascot/frosty-welcome.webp"
+                    alt="Frosty the polar bear mascot waving hello" width="170" height="170" loading="lazy" decoding="async">
+                <p>Your favourites and orders, all in one place.</p>
+            </div>
+            <div class="login-form-panel">
+                <h2 id="login-title">Sign in</h2>
+                <p class="login-subtitle" id="login-subtitle">Sign in to sync your cart and view your orders.</p>
+                <div class="login-mood-badge login-mood-pill" id="login-mood-sticker" data-mood="wave" aria-live="polite">
+                    <img class="login-mood-avatar" id="login-mood-avatar" src="assets/avatars/wave.webp" alt="" width="40" height="40" decoding="async">
+                    <span class="login-mood-text" id="login-mood-text">Frosty says hi! Ready for scoops?</span>
+                </div>
+                <div class="account-panel" id="account-panel" hidden>
+                    <p>Signed in as</p>
+                    <strong id="account-email"></strong>
+                    <p class="account-username" id="account-username" hidden></p>
+                    <p class="account-greeting" id="account-greeting"></p>
+                    <p class="account-message" id="account-message" role="status" aria-live="polite"></p>
+                    <div class="avatar-picker-block">
+                        <p class="login-input-label">Choose your Frosty alias</p>
+                        <div class="avatar-picker" id="avatar-picker" role="group" aria-label="Choose your Frosty avatar"></div>
+                    </div>
+                    <form class="account-name-form" id="account-name-form" hidden novalidate>
+                        <label class="login-input-label" for="account-name-input">What should we call you?</label>
+                        <input id="account-name-input" name="name" type="text" autocomplete="name"
+                            maxlength="80" placeholder="Your name" required>
+                        <p class="account-name-message" id="account-name-message" role="status" aria-live="polite"></p>
+                        <button class="login-continue" id="save-account-name" type="submit">Save my name</button>
+                    </form>
+                    <h3>Recent orders</h3>
+                    <ul class="account-orders" id="account-orders"></ul>
+                    <a class="account-orders-link" href="/orders.html">View order details</a>
+                    <button class="login-continue" id="logout-button" type="button">Sign out</button>
+                </div>
+                <div id="auth-form-panel">
+                    <a class="google-signin-button" href="/api/auth/google">
+                        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+                            <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17Z"/>
+                            <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.29v3.14C3.26 21.3 7.31 24 12 24Z"/>
+                            <path fill="#FBBC05" d="M5.28 14.24c-.24-.72-.38-1.49-.38-2.24s.14-1.52.38-2.24V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.99-3.14Z"/>
+                            <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.99 3.14c.95-2.85 3.6-4.96 6.72-4.96Z"/>
+                        </svg>
+                        <span>Continue with Google</span>
+                    </a>
+                    <div class="auth-divider" aria-hidden="true"><span>or continue with email</span></div>
+                    <div class="login-methods" role="group" aria-label="Account action">
+                        <button type="button" class="active" data-auth-mode="login" aria-pressed="true">Sign in</button>
+                        <button type="button" data-auth-mode="register" aria-pressed="false">Create account</button>
+                    </div>
+                    <form id="login-form" novalidate>
+                        <div class="login-name-field" id="login-name-field" hidden>
+                            <label class="login-input-label" for="login-name">Your name</label>
+                            <input id="login-name" name="name" type="text" autocomplete="name"
+                                maxlength="80" placeholder="How should we greet you?" required>
+                        </div>
+                        <div class="login-name-field login-username-field" id="login-username-field" hidden>
+                            <label class="login-input-label" for="login-username">Username</label>
+                            <input id="login-username" name="username" type="text" autocomplete="username"
+                                minlength="3" maxlength="30" placeholder="e.g. scoop_lover" required>
+                        </div>
+                        <label class="login-input-label" id="login-email-label" for="login-email">Email or username</label>
+                        <input id="login-email" name="email" type="text" autocomplete="username"
+                            placeholder="you@example.com or scoop_lover" maxlength="254" required>
+                        <label class="login-input-label" for="login-password">Password</label>
+                        <input id="login-password" name="password" type="password" autocomplete="current-password"
+                            minlength="8" maxlength="128" required>
+                        <p class="password-hint" id="password-hint">Use your account password.</p>
+                        <p class="login-message" id="login-message" role="status" aria-live="polite"></p>
+                        <p class="login-demo-note" id="auth-environment-note">Your password is stored securely as a salted hash.</p>
+                        <button class="login-continue" id="login-submit" type="submit">Sign in</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="dist/style.js"></script>
+</body>
+</html>
